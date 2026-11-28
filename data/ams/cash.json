@@ -2,6 +2,22 @@
  "rows": [
   {
    "date": "2026-11-20",
+   "item": "cwg_rt",
+   "value": 45.5,
+   "raw": "45.5",
+   "line": "Minneapolis 44.00- 47.00 50.00- 52.00 38.00- 43.00 Minneapolis Weekly Feedstuffs J F M A M J J A S O N D",
+   "report": "roundup"
+  },
+  {
+   "date": "2026-11-20",
+   "item": "yg_rt",
+   "value": 42.0,
+   "raw": "42.0",
+   "line": "Minneapolis 39.00- 45.00 42.00- 50.00 32.00- 36.00 Minneapolis Weekly Feedstuffs",
+   "report": "roundup"
+  },
+  {
+   "date": "2026-11-20",
    "item": "sbo_crude_il",
    "value": 62.465,
    "raw": "58.84-66.09",
@@ -55,23 +71,7 @@
    "raw": "44.0-47.0",
    "line": "Minnesota Ask 44.00-47.00 DN 6.00-DN 5.00 45.67 40.75 FOB-T",
    "report": "byproduct"
-  },
-  {
-   "date": "2026-11-20",
-   "item": "cwg_rt",
-   "value": 45.5,
-   "raw": "45.5",
-   "line": "Minneapolis 44.00- 47.00 50.00- 52.00 38.00- 43.00 Minneapolis Weekly Feedstuffs J F M A M J J A S O N D",
-   "report": "roundup"
-  },
-  {
-   "date": "2026-11-20",
-   "item": "yg_rt",
-   "value": 42.0,
-   "raw": "42.0",
-   "line": "Minneapolis 39.00- 45.00 42.00- 50.00 32.00- 36.00 Minneapolis Weekly Feedstuffs",
-   "report": "roundup"
   }
  ],
- "updated": "2026-11-25"
+ "updated": "2026-11-28"
 }

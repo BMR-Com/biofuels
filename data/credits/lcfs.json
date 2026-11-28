@@ -33,11 +33,11 @@
  ],
  "seed_note": "Seeded from CARB monthly LCFS credit transfer reports; the monthly job appends newer months.",
  "ca_weekly": {
-  "avg_price": 82.72,
+  "avg_price": 83.77,
   "week": null,
-  "checked": "2026-11-25"
+  "checked": "2026-11-28"
  },
- "updated": "2026-11-25",
+ "updated": "2026-11-28",
  "or_monthly": [
   [
    "2016-11",
