@@ -1,4 +1,23 @@
 {
- "checked": "2026-11-28 10:53 UTC",
- "reruns": []
+ "checked": "2026-11-29 10:59 UTC",
+ "reruns": [
+  {
+   "workflow": "daily.yml",
+   "group": "prices",
+   "why": [
+    "prices: late"
+   ],
+   "dispatched": true
+  },
+  {
+   "workflow": "daily.yml",
+   "group": "news",
+   "why": [
+    "news: late",
+    "policy_fedreg: late",
+    "policy_watch: late"
+   ],
+   "dispatched": true
+  }
+ ]
 }
