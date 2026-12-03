@@ -1,7 +1,7 @@
 {
- "checked": "2026-11-25 12:43 UTC",
- "ok": true,
+ "checked": "2026-12-03 18:19 UTC",
+ "ok": false,
  "asof": "2026-11",
  "last_ok": "2026-11-25 12:43 UTC",
- "detail": ""
+ "detail": "RuntimeError: soybean oil block not found"
 }

@@ -1,5 +1,5 @@
 {
- "asof": "2026-08",
+ "asof": "2026-09",
  "unit": "million gal/yr",
  "series": {
   "U.S. Biodiesel Production Capacity (Million Gallons)": [
@@ -274,6 +274,10 @@
    [
     "2026-08",
     1890.0
+   ],
+   [
+    "2026-09",
+    1895.0
    ]
   ],
   "U.S. Fuel Ethanol Production Capacity (Million Gallons)": [
@@ -548,6 +552,10 @@
    [
     "2026-08",
     18410.0
+   ],
+   [
+    "2026-09",
+    18437.0
    ]
   ],
   "U.S. Renewable Diesel and Other Biofuels Production Capacity (Million Gallons)": [
@@ -822,6 +830,10 @@
    [
     "2026-08",
     4972.0
+   ],
+   [
+    "2026-09",
+    5033.0
    ]
   ]
  }
