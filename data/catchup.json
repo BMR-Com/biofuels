@@ -1,4 +1,13 @@
 {
- "checked": "2026-12-03 01:05 UTC",
- "reruns": []
+ "checked": "2026-12-04 03:35 UTC",
+ "reruns": [
+  {
+   "workflow": "monthly.yml",
+   "group": "usda",
+   "why": [
+    "wasde: last run failed"
+   ],
+   "dispatched": true
+  }
+ ]
 }
