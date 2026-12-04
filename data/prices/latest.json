@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:51",
+ "updated": "2026-12-04 11:18",
  "prices": {
   "ZL": {
    "close": 59.95,
@@ -47,7 +47,7 @@
    "stale": false
   },
   "HO": {
-   "close": 3.5828,
+   "close": 3.5901,
    "date": "2026-12-03",
    "contract": "c1",
    "unit": "$/gal",
@@ -56,7 +56,7 @@
    "stale": false
   },
   "RB": {
-   "close": 2.5117,
+   "close": 2.5128,
    "date": "2026-12-03",
    "contract": "c1",
    "unit": "$/gal",
@@ -65,7 +65,7 @@
    "stale": false
   },
   "CL": {
-   "close": 84.31,
+   "close": 84.36,
    "date": "2026-12-03",
    "contract": "c1",
    "unit": "$/bbl",
@@ -74,12 +74,12 @@
    "stale": false
   },
   "CU": {
-   "close": 1.6675,
-   "date": "2026-12-02",
+   "close": 1.6975,
+   "date": "2026-12-03",
    "contract": "c1",
    "unit": "$/gal",
    "desc": "Chicago ethanol (Platts) swap",
-   "prev": 1.655,
+   "prev": 1.6675,
    "stale": false
   },
   "RN4": {
@@ -119,16 +119,16 @@
    "stale": true
   },
   "BHO": {
-   "close": 0.7689,
-   "date": "2026-12-02",
+   "close": 0.8873,
+   "date": "2026-12-03",
    "contract": "c1",
    "unit": "$/gal",
    "desc": "Soybean oil vs NYH ULSD spread swap",
-   "prev": 0.7219,
+   "prev": 0.7689,
    "stale": false
   },
   "FCPO": {
-   "close": 4295.0,
+   "close": 4286.0,
    "date": "2026-12-03",
    "contract": "c1",
    "unit": "MYR/t",
@@ -138,7 +138,7 @@
   },
   "FUCO": {
    "close": 903.5,
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "contract": "c1",
    "unit": "$/t",
    "desc": "Bursa used cooking oil",
@@ -200,22 +200,22 @@
    "stale": true
   },
   "USDMYR": {
-   "close": 4.165,
-   "date": "2026-12-03",
+   "close": 4.188,
+   "date": "2026-12-04",
    "unit": "fx",
    "desc": "USDMYR",
    "stale": false
   },
   "USDCAD": {
-   "close": 1.42697,
-   "date": "2026-12-03",
+   "close": 1.4283,
+   "date": "2026-12-04",
    "unit": "fx",
    "desc": "USDCAD",
    "stale": false
   },
   "EURUSD": {
-   "close": 1.08169,
-   "date": "2026-12-03",
+   "close": 1.07967,
+   "date": "2026-12-04",
    "unit": "fx",
    "desc": "EURUSD",
    "stale": false
