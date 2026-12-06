@@ -1,6 +1,26 @@
 {
- "checked": "2026-12-05 11:11 UTC",
+ "checked": "2026-12-06 10:54 UTC",
  "reruns": [
+  {
+   "workflow": "daily.yml",
+   "group": "prices",
+   "why": [
+    "prices: late",
+    "model_economics: late",
+    "model_balance: late"
+   ],
+   "dispatched": true
+  },
+  {
+   "workflow": "daily.yml",
+   "group": "news",
+   "why": [
+    "news: late",
+    "policy_fedreg: late",
+    "policy_watch: late"
+   ],
+   "dispatched": true
+  },
   {
    "workflow": "monthly.yml",
    "group": "usda",
