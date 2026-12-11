@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10 17:18 UTC",
+ "checked": "2026-12-11 18:42 UTC",
  "reruns": [
   {
    "workflow": "daily.yml",
@@ -26,6 +26,22 @@
    "group": "ams",
    "why": [
     "ams_cash: late"
+   ],
+   "dispatched": true
+  },
+  {
+   "workflow": "weekly.yml",
+   "group": "carb",
+   "why": [
+    "lcfs_ca_weekly: late"
+   ],
+   "dispatched": true
+  },
+  {
+   "workflow": "weekly.yml",
+   "group": "spot",
+   "why": [
+    "eia_spot: late"
    ],
    "dispatched": true
   },
