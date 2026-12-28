@@ -76,8 +76,8 @@ class TV:
 def fill_missed(df, o):
     """Adds days the feed missed from the com desk's per-contract closes, using the contract whose recent closes match the
     front series (the two feeds roll on different days). No match, no fill."""
-    c = df["c1"].dropna(); last = c.index[-1]; near = [d for d in c.index[-6:] if d in o.index]
-    if len(near) < 3:
+    c = df["c1"].dropna(); last = c.index[-1]; near = [d for d in c.index[-3:] if d in o.index]      # short, so a roll does not blur the match
+    if len(near) < 2:
         return
     gap = (o.loc[near].sub(c[near], axis=0).abs().mean() / c[near].abs().mean()).dropna()
     if gap.empty or gap.min() > .002:
