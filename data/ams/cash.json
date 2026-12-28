@@ -71,7 +71,79 @@
    "raw": "44.0-47.0",
    "line": "Minnesota Ask 44.00-47.00 DN 6.00-DN 5.00 45.67 40.75 FOB-T",
    "report": "byproduct"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "sbo_crude_il",
+   "value": 59.92,
+   "raw": "55.92-63.92",
+   "line": "Illinois Ask -200.00F to 600.00F No Comp 55.92-63.92 DN 0.39-DN 0.23 59.92 FOB-T/R",
+   "report": "processor"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "sbo_crude_ia",
+   "value": 57.595,
+   "raw": "56.42-58.77",
+   "line": "Iowa Ask -150.00F to 85.00F UNCH-DN 65.00 56.42-58.77 DN 0.39-DN 1.04 57.87 FOB-T/R",
+   "report": "processor"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "dco_il",
+   "value": 61.0,
+   "raw": "60.0-62.0",
+   "line": "Illinois Ask 60.00-62.00 DN 2.00-DN 1.00 61.00 53.50 FOB - T Current",
+   "report": "ethanol"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "yg_mn",
+   "value": 40.0,
+   "raw": "36.0-44.0",
+   "line": "Minnesota Ask 36.00-44.00 DN 2.00-DN 3.00 39.00 35.75 FOB-T",
+   "report": "byproduct"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "yg_ca",
+   "value": 46.5,
+   "raw": "45.5-47.5",
+   "line": "CA-South Ask 45.50-47.50 UNCH 46.50 39.50 FOB-T/R",
+   "report": "byproduct"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "cwg_mn",
+   "value": 44.5,
+   "raw": "43.0-46.0",
+   "line": "Minnesota Ask 43.00-46.00 UNCH 44.67 44.13 FOB-T",
+   "report": "byproduct"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "tallow_edible",
+   "value": 64.0,
+   "raw": "64.0",
+   "line": "Chicago 64.00 63.50- 65.50 55.00 Tallows, Proteins and Hides",
+   "report": "roundup"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "cwg_rt",
+   "value": 44.5,
+   "raw": "44.5",
+   "line": "Minneapolis 43.00- 46.00 43.00- 46.00 38.00- 47.50 Minneapolis Weekly Feedstuffs J F M A M J J A S O N D",
+   "report": "roundup"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "yg_rt",
+   "value": 40.0,
+   "raw": "40.0",
+   "line": "Minneapolis 36.00- 44.00 38.00- 47.00 32.00- 41.00 Minneapolis Weekly Feedstuffs",
+   "report": "roundup"
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-12-28"
 }
