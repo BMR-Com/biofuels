@@ -1,0 +1,23 @@
+name: trade
+# US imports of feedstocks (Census, about the 5th) and Brazil biodiesel output (ANP, end of month), then the desk summary.
+on:
+  schedule:
+    - cron: '10 17 8,28 * *'
+  workflow_dispatch:
+    inputs:
+      only: {description: 'all', default: all}
+permissions: {contents: write}
+concurrency: {group: trade, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11', cache: pip}
+      - run: pip install -q -r requirements.txt
+      - continue-on-error: true
+        run: python pipelines/trade.py
+      - name: commit
+        run: pipelines/commit.sh "trade: $(date -u +%F)"
