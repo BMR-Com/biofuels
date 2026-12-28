@@ -44,7 +44,7 @@ SYMS = {
     "HVO":  ("NYMEX", "HVO", "$/t", "HVO Class II FOB ARA (Argus)", True),
 }
 COM = ("ZL", "ZS", "ZM", "ZC", "HO", "RB", "CL")
-COM_URL = "https://raw.githubusercontent.com/BMR-Com/US-commodity-desk/main/data/ohlc/{}.csv"
+COM_URL = "https://raw.githubusercontent.com/BMR-Com/US-commodity-desk/main/data/contracts/{}.csv"
 FX = {"USDMYR": ("FX_IDC", "USDMYR"), "USDCAD": ("FX_IDC", "USDCAD"), "EURUSD": ("FX_IDC", "EURUSD")}
 CURVES = {"ZL": "FHKNQUVZ", "HO": CODES}   # listed months used for the curve
 
@@ -71,6 +71,21 @@ class TV:
                 print(sym, ex, "err", str(e)[:80])
             time.sleep(2 + 2 * a)
         return None
+
+
+def fill_missed(df, o):
+    """Adds days the feed missed from the com desk's per-contract closes, using the contract whose recent closes match the
+    front series (the two feeds roll on different days). No match, no fill."""
+    c = df["c1"].dropna(); last = c.index[-1]; near = [d for d in c.index[-6:] if d in o.index]
+    if len(near) < 3:
+        return
+    gap = (o.loc[near].sub(c[near], axis=0).abs().mean() / c[near].abs().mean()).dropna()
+    if gap.empty or gap.min() > .002:
+        return
+    for d, v in o[gap.idxmin()].dropna().items():
+        if d > last:
+            df.loc[d, "c1"] = v
+            print("filled", gap.idxmin(), d, v)
 
 
 def next_contracts(months, n, today):
@@ -127,10 +142,8 @@ def fetch_all():
             best = "c1"                      # a missed day is no reason to jump to the next contract
         if key in COM and best == "c1":      # the US Commodity Desk's daily bars fill days this feed missed
             try:
-                o = pd.read_csv(COM_URL.format(key)); o = o[o.series == "cont"].set_index("date").close; o.index = pd.to_datetime(o.index).date
-                o = o[(o.index > series["c1"].index[-1].date()) & (o.index <= today)]
-                for d_, v_ in o.items():
-                    df.loc[d_, "c1"] = v_
+                o = pd.read_csv(COM_URL.format(key)).pivot_table(index="date", columns="contract", values="close"); o.index = pd.to_datetime(o.index).date
+                fill_missed(df, o)
                 df = df.sort_index()
             except Exception as e:
                 print(key, "com bars", type(e).__name__)
