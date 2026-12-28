@@ -3,6 +3,7 @@
 set -u
 msg="$1"
 git config user.name "bmr-data-bot"; git config user.email "bot@users.noreply.github.com"
+python3 pipelines/keep_good.py || true   # an empty or cut-short file never replaces good data
 git add data logs 2>/dev/null
 git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
 git commit -q -m "$msg"

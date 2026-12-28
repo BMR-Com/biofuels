@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
 EXCLUDE_DIRS = {"raw", "status"}
-EXCLUDE_FILES = {"status.json", "assumptions.json", "catchup.json"}
+EXCLUDE_FILES = {"status.json", "assumptions.json", "catchup.json", "kept.json"}
 
 
 def primers():

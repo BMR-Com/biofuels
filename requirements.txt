@@ -9,4 +9,4 @@ html5lib
 beautifulsoup4
 markdown
 websocket-client
-tvdatafeed @ git+https://github.com/rongardF/tvdatafeed.git
+./vendor/tvdatafeed

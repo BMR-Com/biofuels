@@ -48,6 +48,8 @@ def main():
         except Exception as e:
             print("WASDE", key, e)
             continue
+        if "SOYBEAN OIL" not in txt:      # before noon ET on release day USDA serves a "not yet available" page
+            print("WASDE", key, "not released yet"); continue
         save_raw("wasde", f"wasde{m:02d}{y % 100:02d}.txt", txt)
         state["reports"][key] = parse(txt)
         print(key, state["reports"][key]["rows"].get("Biofuel"))
