@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28 01:14",
+ "updated": "2026-12-28 01:27",
  "prices": {
   "ZL": {
-   "close": 58.49,
-   "date": "2026-12-23",
+   "close": 58.62,
+   "date": "2026-12-24",
    "contract": "c1",
    "unit": "c/lb",
    "desc": "CBOT soybean oil",
-   "prev": 58.47,
+   "prev": 58.49,
    "stale": false
   },
   "ZS": {
-   "close": 1279.0,
+   "close": 1276.5,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "c/bu",
@@ -65,7 +65,7 @@
    "stale": false
   },
   "CL": {
-   "close": 80.63,
+   "close": 80.93,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "$/bbl",
@@ -200,21 +200,21 @@
    "stale": true
   },
   "USDMYR": {
-   "close": 4.152,
+   "close": 4.153,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "USDMYR",
    "stale": false
   },
   "USDCAD": {
-   "close": 1.4344,
+   "close": 1.4336,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "USDCAD",
    "stale": false
   },
   "EURUSD": {
-   "close": 1.0699,
+   "close": 1.07022,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "EURUSD",

@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "inputs": {
   "ulsd": 3.1781,
   "jet": 2.955,
@@ -8,14 +8,14 @@
   "d3": null,
   "lcfs": 90.93,
   "lcfs_src": "CARB weekly average 2026-12-28",
-  "zl_c_lb": 58.49,
-  "boho": 1.2087,
+  "zl_c_lb": 58.62,
+  "boho": 1.2184,
   "d4_minus_d6": 0.3292,
   "rin_bd_per_gal": 2.6136,
-  "boho_cover": 1.4049,
+  "boho_cover": 1.3952,
   "feeds": {
    "soybean": {
-    "c_lb": 58.49,
+    "c_lb": 58.62,
     "src": "CBOT soybean oil front month"
    },
    "dco": {
@@ -23,11 +23,11 @@
     "src": "USDA AMS distillers corn oil 2026-12-18"
    },
    "tallow": {
-    "c_lb": 64.49,
+    "c_lb": 64.62,
     "src": "CBOT soybean oil +6c/lb (desk spread; cash quote missing)"
    },
    "uco": {
-    "c_lb": 60.49,
+    "c_lb": 60.62,
     "src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)"
    },
    "yellow_grease": {
@@ -35,11 +35,11 @@
     "src": "USDA AMS yellow grease 2026-12-18 (reference only)"
    },
    "canola": {
-    "c_lb": 62.49,
+    "c_lb": 62.62,
     "src": "CBOT soybean oil +4c/lb (no free US canola oil cash price)"
    },
    "palm": {
-    "c_lb": 51.68,
+    "c_lb": 51.67,
     "src": "Bursa FCPO converted at USD/MYR (not RFS-eligible; comparison only)"
    },
    "uco_asia": {
@@ -53,9 +53,9 @@
    "id": "soy_bd",
    "label": "Soybean oil biodiesel",
    "fuel": "BD",
-   "feed_c_lb": 58.49,
+   "feed_c_lb": 58.62,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 4.387,
+   "feed_per_gal": 4.396,
    "opex": 0.5,
    "fuel_px": 3.1781,
    "ev": 1.5,
@@ -63,9 +63,9 @@
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.289,
    "coproduct": 0.075,
-   "margin_ex_ca": 1.47,
-   "margin_ca": 1.759,
-   "breakeven_d4_ex_ca": 0.763,
+   "margin_ex_ca": 1.46,
+   "margin_ca": 1.749,
+   "breakeven_d4_ex_ca": 0.769,
    "ci_carb": 55,
    "ci_45z": 27
   },
@@ -73,9 +73,9 @@
    "id": "soy_rd",
    "label": "Soybean oil renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 58.49,
+   "feed_c_lb": 58.62,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 4.855,
+   "feed_per_gal": 4.865,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.7,
@@ -83,9 +83,9 @@
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.285,
    "coproduct": 0.1,
-   "margin_ex_ca": 1.175,
-   "margin_ca": 1.46,
-   "breakeven_d4_ex_ca": 1.051,
+   "margin_ex_ca": 1.165,
+   "margin_ca": 1.45,
+   "breakeven_d4_ex_ca": 1.057,
    "ci_carb": 56,
    "ci_45z": 27
   },
@@ -93,9 +93,9 @@
    "id": "canola_rd",
    "label": "Canola oil renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 62.49,
+   "feed_c_lb": 62.62,
    "feed_src": "CBOT soybean oil +4c/lb (no free US canola oil cash price)",
-   "feed_per_gal": 5.187,
+   "feed_per_gal": 5.197,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.7,
@@ -103,9 +103,9 @@
    "z45_per_gal": 0.511,
    "lcfs_per_gal": 0.356,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.865,
-   "margin_ca": 1.22,
-   "breakeven_d4_ex_ca": 1.234,
+   "margin_ex_ca": 0.854,
+   "margin_ca": 1.21,
+   "breakeven_d4_ex_ca": 1.24,
    "ci_carb": 50,
    "ci_45z": 26
   },
@@ -133,9 +133,9 @@
    "id": "tallow_rd",
    "label": "Tallow renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 64.49,
+   "feed_c_lb": 64.62,
    "feed_src": "CBOT soybean oil +6c/lb (desk spread; cash quote missing)",
-   "feed_per_gal": 5.353,
+   "feed_per_gal": 5.363,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.7,
@@ -143,9 +143,9 @@
    "z45_per_gal": 0.788,
    "lcfs_per_gal": 0.509,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.976,
-   "margin_ca": 1.485,
-   "breakeven_d4_ex_ca": 1.169,
+   "margin_ex_ca": 0.965,
+   "margin_ca": 1.474,
+   "breakeven_d4_ex_ca": 1.175,
    "ci_carb": 37,
    "ci_45z": 13
   },
@@ -153,9 +153,9 @@
    "id": "uco_rd",
    "label": "Domestic UCO renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 60.49,
+   "feed_c_lb": 60.62,
    "feed_src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)",
-   "feed_per_gal": 5.021,
+   "feed_per_gal": 5.031,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.7,
@@ -163,9 +163,9 @@
    "z45_per_gal": 0.873,
    "lcfs_per_gal": 0.686,
    "coproduct": 0.1,
-   "margin_ex_ca": 1.393,
-   "margin_ca": 2.079,
-   "breakeven_d4_ex_ca": 0.923,
+   "margin_ex_ca": 1.382,
+   "margin_ca": 2.068,
+   "breakeven_d4_ex_ca": 0.929,
    "ci_carb": 22,
    "ci_45z": 9
   },
@@ -173,9 +173,9 @@
    "id": "uco_imp_rd",
    "label": "Imported UCO renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 60.49,
+   "feed_c_lb": 60.62,
    "feed_src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)",
-   "feed_per_gal": 5.021,
+   "feed_per_gal": 5.031,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.7,
@@ -183,9 +183,9 @@
    "z45_per_gal": 0.0,
    "lcfs_per_gal": 0.686,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.52,
-   "margin_ca": 1.205,
-   "breakeven_d4_ex_ca": 1.437,
+   "margin_ex_ca": 0.509,
+   "margin_ca": 1.194,
+   "breakeven_d4_ex_ca": 1.443,
    "ci_carb": 22,
    "ci_45z": 9
   },
@@ -193,9 +193,9 @@
    "id": "soy_saf",
    "label": "Soybean oil SAF (HEFA)",
    "fuel": "SAF",
-   "feed_c_lb": 58.49,
+   "feed_c_lb": 58.62,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 5.264,
+   "feed_per_gal": 5.276,
    "opex": 0.9,
    "fuel_px": 2.955,
    "ev": 1.6,
@@ -203,9 +203,9 @@
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.278,
    "coproduct": 0.25,
-   "margin_ex_ca": 0.319,
-   "margin_ca": 0.596,
-   "breakeven_d4_ex_ca": 1.543,
+   "margin_ex_ca": 0.307,
+   "margin_ca": 0.585,
+   "breakeven_d4_ex_ca": 1.551,
    "ci_carb": 56,
    "ci_45z": 27
   }
@@ -215,9 +215,9 @@
    "id": "soy_bd",
    "label": "Soybean oil biodiesel",
    "fuel": "BD",
-   "feed_c_lb": 58.49,
+   "feed_c_lb": 58.62,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 4.387,
+   "feed_per_gal": 4.396,
    "opex": 0.5,
    "fuel_px": 3.1781,
    "ev": 1.5,
@@ -225,9 +225,9 @@
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.289,
    "coproduct": 0.075,
-   "margin_ex_ca": 1.47,
-   "margin_ca": 1.759,
-   "breakeven_d4_ex_ca": 0.763,
+   "margin_ex_ca": 1.46,
+   "margin_ca": 1.749,
+   "breakeven_d4_ex_ca": 0.769,
    "ci_carb": 55,
    "ci_45z": 27
   },
@@ -235,9 +235,9 @@
    "id": "soy_rd",
    "label": "Soybean oil renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 58.49,
+   "feed_c_lb": 58.62,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 4.855,
+   "feed_per_gal": 4.865,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.5,
@@ -245,9 +245,9 @@
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.285,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.827,
-   "margin_ca": 1.112,
-   "breakeven_d4_ex_ca": 1.191,
+   "margin_ex_ca": 0.816,
+   "margin_ca": 1.101,
+   "breakeven_d4_ex_ca": 1.198,
    "ci_carb": 56,
    "ci_45z": 27
   },
@@ -255,9 +255,9 @@
    "id": "canola_rd",
    "label": "Canola oil renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 62.49,
+   "feed_c_lb": 62.62,
    "feed_src": "CBOT soybean oil +4c/lb (no free US canola oil cash price)",
-   "feed_per_gal": 5.187,
+   "feed_per_gal": 5.197,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.5,
@@ -265,9 +265,9 @@
    "z45_per_gal": 0.511,
    "lcfs_per_gal": 0.356,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.516,
-   "margin_ca": 0.872,
-   "breakeven_d4_ex_ca": 1.398,
+   "margin_ex_ca": 0.505,
+   "margin_ca": 0.861,
+   "breakeven_d4_ex_ca": 1.405,
    "ci_carb": 50,
    "ci_45z": 26
   },
@@ -295,9 +295,9 @@
    "id": "tallow_rd",
    "label": "Tallow renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 64.49,
+   "feed_c_lb": 64.62,
    "feed_src": "CBOT soybean oil +6c/lb (desk spread; cash quote missing)",
-   "feed_per_gal": 5.353,
+   "feed_per_gal": 5.363,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.5,
@@ -305,9 +305,9 @@
    "z45_per_gal": 0.788,
    "lcfs_per_gal": 0.509,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.627,
-   "margin_ca": 1.136,
-   "breakeven_d4_ex_ca": 1.324,
+   "margin_ex_ca": 0.616,
+   "margin_ca": 1.125,
+   "breakeven_d4_ex_ca": 1.332,
    "ci_carb": 37,
    "ci_45z": 13
   },
@@ -315,9 +315,9 @@
    "id": "uco_rd",
    "label": "Domestic UCO renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 60.49,
+   "feed_c_lb": 60.62,
    "feed_src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)",
-   "feed_per_gal": 5.021,
+   "feed_per_gal": 5.031,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.5,
@@ -325,9 +325,9 @@
    "z45_per_gal": 0.873,
    "lcfs_per_gal": 0.686,
    "coproduct": 0.1,
-   "margin_ex_ca": 1.044,
-   "margin_ca": 1.73,
-   "breakeven_d4_ex_ca": 1.046,
+   "margin_ex_ca": 1.034,
+   "margin_ca": 1.719,
+   "breakeven_d4_ex_ca": 1.053,
    "ci_carb": 22,
    "ci_45z": 9
   },
@@ -335,9 +335,9 @@
    "id": "uco_imp_rd",
    "label": "Imported UCO renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 60.49,
+   "feed_c_lb": 60.62,
    "feed_src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)",
-   "feed_per_gal": 5.021,
+   "feed_per_gal": 5.031,
    "opex": 0.7,
    "fuel_px": 3.1781,
    "ev": 1.5,
@@ -345,9 +345,9 @@
    "z45_per_gal": 0.0,
    "lcfs_per_gal": 0.686,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.171,
-   "margin_ca": 0.857,
-   "breakeven_d4_ex_ca": 1.628,
+   "margin_ex_ca": 0.16,
+   "margin_ca": 0.846,
+   "breakeven_d4_ex_ca": 1.636,
    "ci_carb": 22,
    "ci_45z": 9
   },
@@ -355,9 +355,9 @@
    "id": "soy_saf",
    "label": "Soybean oil SAF (HEFA)",
    "fuel": "SAF",
-   "feed_c_lb": 58.49,
+   "feed_c_lb": 58.62,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 5.264,
+   "feed_per_gal": 5.276,
    "opex": 0.9,
    "fuel_px": 2.955,
    "ev": 1.5,
@@ -365,9 +365,9 @@
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.278,
    "coproduct": 0.25,
-   "margin_ex_ca": 0.144,
-   "margin_ca": 0.422,
-   "breakeven_d4_ex_ca": 1.646,
+   "margin_ex_ca": 0.133,
+   "margin_ca": 0.41,
+   "breakeven_d4_ex_ca": 1.654,
    "ci_carb": 56,
    "ci_45z": 27
   }
@@ -11203,6 +11203,10 @@
    [
     "2026-12-23",
     58.49
+   ],
+   [
+    "2026-12-24",
+    58.62
    ]
   ],
   "ho": [
@@ -22021,6 +22025,10 @@
    [
     "2026-12-23",
     3.2949
+   ],
+   [
+    "2026-12-24",
+    3.1781
    ]
   ],
   "d4": [
@@ -32838,6 +32846,10 @@
    ],
    [
     "2026-12-23",
+    1.7424
+   ],
+   [
+    "2026-12-24",
     1.7424
    ]
   ],
@@ -43657,6 +43669,10 @@
    [
     "2026-12-23",
     1.0918
+   ],
+   [
+    "2026-12-24",
+    1.2184
    ]
   ],
   "rin_bd": [
@@ -54474,6 +54490,10 @@
    ],
    [
     "2026-12-23",
+    2.6136
+   ],
+   [
+    "2026-12-24",
     2.6136
    ]
   ],
@@ -65293,15 +65313,19 @@
    [
     "2026-12-23",
     1.0968
+   ],
+   [
+    "2026-12-24",
+    0.9702
    ]
   ]
  },
  "read": [
-  "BOHO is +1.21 $/gal; D4 x 1.5 = 2.61, so RINs cover the soybean oil premium to heating oil by 1.40 $/gal before 45Z and LCFS.",
+  "BOHO is +1.22 $/gal; D4 x 1.5 = 2.61, so RINs cover the soybean oil premium to heating oil by 1.40 $/gal before 45Z and LCFS.",
   "D4 trades +0.329 over D6: a wide spread says biomass-based diesel, not ethanol, is the marginal RIN.",
-  "Best screen margin: Domestic UCO renewable diesel at +2.08 $/gal into California; weakest: Imported UCO renewable diesel at +0.52 $/gal outside it.",
+  "Best screen margin: Domestic UCO renewable diesel at +2.07 $/gal into California; weakest: Imported UCO renewable diesel at +0.51 $/gal outside it.",
   "Highest breakeven D4 is Imported UCO renewable diesel at 1.44 vs D4 at 1.74: even the marginal pathway runs at screen prices.",
   "Mandate: D4 generation through 2026-11 runs at 8.34 bn RINs a year vs a 9.07 bn biomass-based diesel obligation (-0.73 bn); the rest of the year needs 1.42 bn a month vs 0.69 so far, so the RIN has to keep paying for more gallons (or carryover RINs get drawn).",
-  "Soybean oil biodiesel: +1.47 $/gal with 45Z of 0.49; breakeven D4 0.76."
+  "Soybean oil biodiesel: +1.46 $/gal with 45Z of 0.49; breakeven D4 0.77."
  ]
 }

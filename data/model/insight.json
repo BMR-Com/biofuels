@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "view": "Mixed",
  "n_up": 4,
  "n_dn": 3,
- "lead": "Soybean oil is at 58.5\u00a2, down 3% in a month and 34% of the way up its one-year range. A biodiesel plant could pay about 78\u00a2 at today's diesel and credit prices, so plant economics are not what is holding the price back. Policy is the open question: the 2026 mandate is running 0.7 billion credits short, though up to 1.4 billion left over from 2025 could help fill the hole, and EPA has not said whether waived volumes will be added back.",
+ "lead": "Soybean oil is at 58.6\u00a2, down 2% in a month and 34% of the way up its one-year range. A biodiesel plant could pay about 78\u00a2 at today's diesel and credit prices, so plant economics are not what is holding the price back. Policy is the open question: the 2026 mandate is running 0.7 billion credits short, though up to 1.4 billion left over from 2025 could help fill the hole, and EPA has not said whether waived volumes will be added back.",
  "points": [
   {
    "k": "Plant margins",
    "s": 1,
-   "t": "A plant can pay 78\u00a2 for oil that costs 58\u00a2",
+   "t": "A plant can pay 78\u00a2 for oil that costs 59\u00a2",
    "x": "Diesel is worth 42\u00a2 a pound of oil and credits another 35\u00a2. The 20\u00a2 cushion says plants want more oil, not less."
   },
   {
@@ -26,7 +26,7 @@
   {
    "k": "Credit price",
    "s": -1,
-   "t": "D4 credits at $1.74, down 28\u00a2 in a month",
+   "t": "D4 credits at $1.74, down 26\u00a2 in a month",
    "x": "Settled 23 Dec. Each 10\u00a2 on the credit moves what a plant can pay by 2\u00a2 a pound."
   },
   {
@@ -90,8 +90,8 @@
    ]
   ],
   "can_pay": 78.1,
-  "price": 58.49,
-  "gap": 19.6,
+  "price": 58.62,
+  "gap": 19.5,
   "no_tax": 71.6,
   "hist": [
    [
@@ -755,10 +755,10 @@
     44.5
    ],
    [
-    "2026-12-23",
-    73.1,
-    58.5,
-    43.9
+    "2026-12-24",
+    71.6,
+    58.6,
+    42.4
    ]
   ],
   "d4_date": "2026-12-23",
@@ -828,10 +828,10 @@
   "next_month_need": 0.77,
   "asof": "2026-11"
  },
- "month_chg": -2.5,
+ "month_chg": -1.6,
  "range": [
   48.11,
   79.09
  ],
- "d4_chg": -0.275
+ "d4_chg": -0.261
 }
