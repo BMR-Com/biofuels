@@ -57,7 +57,8 @@ def fats():
 
 
 def wasde():
-    D = json.loads(raw("wasde/json/Oil,_Soybean.json"))["data"]; al = {"biofuel": ("Biofuel", "Biodiesel", "Methyl Ester", "For methyl ester", "For Methyl Ester"), "stocks": ("Ending stocks",),
+    r = requests.get("https://raw.githubusercontent.com/BMR-Com/wasde-analytics/main/data/Oil,_Soybean.json", timeout=90); r.raise_for_status()
+    D = r.json()["data"]; al = {"biofuel": ("Biofuel", "Biodiesel", "Methyl Ester", "For methyl ester", "For Methyl Ester"), "stocks": ("Ending stocks",),
          "prod": ("Production",), "imports": ("Imports",), "exports": ("Exports",), "food": ("Food, Feed & other Industrial",), "price": ("Avg. Farm Price", "Avg. farm price")}
     out = {}
     for k, names in al.items():

@@ -43,6 +43,8 @@ SYMS = {
     "UCR":  ("NYMEX", "UCR", "$/t", "UCOME biodiesel FOB ARA (Argus)", True),
     "HVO":  ("NYMEX", "HVO", "$/t", "HVO Class II FOB ARA (Argus)", True),
 }
+COM = ("ZL", "ZS", "ZM", "ZC", "HO", "RB", "CL")
+COM_URL = "https://raw.githubusercontent.com/BMR-Com/US-commodity-desk/main/data/ohlc/{}.csv"
 FX = {"USDMYR": ("FX_IDC", "USDMYR"), "USDCAD": ("FX_IDC", "USDCAD"), "EURUSD": ("FX_IDC", "EURUSD")}
 CURVES = {"ZL": "FHKNQUVZ", "HO": CODES}   # listed months used for the curve
 
@@ -121,6 +123,17 @@ def fetch_all():
         df = df.sort_index()
         # front = the series with the newest bar (ties: c1); for thin markets this skips a stuck 1!
         best = max(series, key=lambda k: (series[k].index[-1], k == "c1"))
+        if not thin and "c1" in series and (series[best].index[-1] - series["c1"].index[-1]).days <= 5:
+            best = "c1"                      # a missed day is no reason to jump to the next contract
+        if key in COM and best == "c1":      # the US Commodity Desk's daily bars fill days this feed missed
+            try:
+                o = pd.read_csv(COM_URL.format(key)); o = o[o.series == "cont"].set_index("date").close; o.index = pd.to_datetime(o.index).date
+                o = o[(o.index > series["c1"].index[-1].date()) & (o.index <= today)]
+                for d_, v_ in o.items():
+                    df.loc[d_, "c1"] = v_
+                df = df.sort_index()
+            except Exception as e:
+                print(key, "com bars", type(e).__name__)
         s = df[best].dropna()
         extra = OUT.parent / "manual" / "rin_prices.csv"      # settlements added by hand when the free feed runs late
         if key in ("RN4", "RN6") and extra.exists():
