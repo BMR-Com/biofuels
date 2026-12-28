@@ -1,3 +1,4 @@
 {"t": "2026-11-25 12:43 UTC", "source": "eia_feedstocks", "ok": true, "asof": "2026-08", "detail": ""}
 {"t": "2026-11-28 22:31 UTC", "source": "eia_feedstocks", "ok": true, "asof": "2026-08", "detail": ""}
 {"t": "2026-12-03 18:19 UTC", "source": "eia_feedstocks", "ok": true, "asof": "2026-09", "detail": ""}
+{"t": "2026-12-28 00:38 UTC", "source": "eia_feedstocks", "ok": false, "asof": null, "detail": "RuntimeError: https://www.eia.gov/dnav/pet/xls/PET_PNP_FEEDBIOFUEL_DCU_NUS_M.xls -> HTTP 403"}

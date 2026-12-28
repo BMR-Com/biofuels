@@ -688,43 +688,43 @@
    ],
    [
     "2025-01",
-    83703303,
-    83703303
+    83703408,
+    83703408
    ],
    [
     "2025-02",
-    83324557,
-    83324557
+    83329035,
+    83329035
    ],
    [
     "2025-03",
-    98855213,
-    98855213
+    98862265,
+    98862265
    ],
    [
     "2025-04",
-    106031655,
-    106031655
+    106036683,
+    106036683
    ],
    [
     "2025-05",
-    116105713,
-    116105713
+    116115091,
+    116115091
    ],
    [
     "2025-06",
-    109262057,
-    109262057
+    109262092,
+    109262092
    ],
    [
     "2025-07",
-    116672170,
-    116672170
+    116673889,
+    116673889
    ],
    [
     "2025-08",
-    119810238,
-    119810238
+    119811805,
+    119811805
    ],
    [
     "2025-09",
@@ -763,13 +763,13 @@
    ],
    [
     "2026-04",
-    123928472,
-    123928472
+    123938762,
+    123938762
    ],
    [
     "2026-05",
-    130803141,
-    130803141
+    130805538,
+    130805538
    ],
    [
     "2026-06",
@@ -783,18 +783,23 @@
    ],
    [
     "2026-08",
-    136115694,
-    136115694
+    136116115,
+    136116115
    ],
    [
     "2026-09",
-    136645132,
-    136645132
+    137128161,
+    137128161
    ],
    [
     "2026-10",
-    13549431,
-    13549431
+    136750637,
+    136750637
+   ],
+   [
+    "2026-11",
+    22107642,
+    22107642
    ]
   ],
   "D4": [
@@ -1725,8 +1730,8 @@
    ],
    [
     "2025-12",
-    673019757,
-    408368475
+    673028672,
+    408374418
    ],
    [
     "2026-01",
@@ -1765,18 +1770,23 @@
    ],
    [
     "2026-08",
-    716021626,
-    438842813
+    716989238,
+    439412287
    ],
    [
     "2026-09",
-    792238980,
-    485773912
+    792289656,
+    485803721
    ],
    [
     "2026-10",
-    757874955,
-    466668895
+    757877105,
+    466670328
+   ],
+   [
+    "2026-11",
+    724773492,
+    446688334
    ]
   ],
   "D5": [
@@ -2717,8 +2727,8 @@
    ],
    [
     "2026-02",
-    17232122,
-    12095584
+    17488502,
+    12266504
    ],
    [
     "2026-03",
@@ -2742,8 +2752,8 @@
    ],
    [
     "2026-07",
-    27531876,
-    18441720
+    27572786,
+    18468993
    ],
    [
     "2026-08",
@@ -2757,8 +2767,13 @@
    ],
    [
     "2026-10",
-    19181242,
-    13747466
+    29216218,
+    19698491
+   ],
+   [
+    "2026-11",
+    22349515,
+    15928245
    ]
   ],
   "D6": [
@@ -3654,8 +3669,8 @@
    ],
    [
     "2025-05",
-    1218964744,
-    1218964744
+    1219000071,
+    1219000071
    ],
    [
     "2025-06",
@@ -3689,8 +3704,8 @@
    ],
    [
     "2025-12",
-    1318701054,
-    1318701054
+    1318701066,
+    1318701066
    ],
    [
     "2026-01",
@@ -3724,8 +3739,8 @@
    ],
    [
     "2026-07",
-    1289231259,
-    1289231259
+    1293035708,
+    1293035708
    ],
    [
     "2026-08",
@@ -3739,8 +3754,13 @@
    ],
    [
     "2026-10",
-    1261395796,
-    1261395796
+    1261426668,
+    1261426668
+   ],
+   [
+    "2026-11",
+    1245757380,
+    1245757380
    ]
   ],
   "D7": [
@@ -4112,10 +4132,10 @@
   ]
  },
  "source_file": {
-  "rindata": "https://www.epa.gov/system/files/other-files/2026-11/rindata_oct2026.csv",
-  "fuelproduction": "https://www.epa.gov/system/files/other-files/2026-11/fuelproduction_oct2026.csv",
-  "generationbreakout": "https://www.epa.gov/system/files/other-files/2026-11/generationbreakout_oct2026.csv",
-  "availablerins": "https://www.epa.gov/system/files/other-files/2026-11/availablerins_oct2026.csv"
+  "rindata": "https://www.epa.gov/system/files/other-files/2026-12/rindata-nov2026.csv",
+  "fuelproduction": "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv",
+  "generationbreakout": "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv",
+  "availablerins": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv"
  },
  "by_fuel": {
   "2021": [
@@ -4747,8 +4767,8 @@
     "d": "D4",
     "fuel": "Biodiesel (EV 1.5)",
     "ev": 1.5,
-    "rins": 1711019869,
-    "gal": 1140665940
+    "rins": 1711028784,
+    "gal": 1140671883
    },
    {
     "d": "D4",
@@ -4796,8 +4816,8 @@
     "d": "D3",
     "fuel": "Renewable Natural Gas - RNG",
     "ev": null,
-    "rins": 1204647056,
-    "gal": 1204647056
+    "rins": 1204676418,
+    "gal": 1204676418
    },
    {
     "d": "D7",
@@ -4817,8 +4837,8 @@
     "d": "D6",
     "fuel": "Non-cellulosic Ethanol (EV 1.0)",
     "ev": 1.0,
-    "rins": 14666544855,
-    "gal": 14666544855
+    "rins": 14666580194,
+    "gal": 14666580194
    }
   ],
   "2026": [
@@ -4826,99 +4846,99 @@
     "d": "D5",
     "fuel": "LPG (EV 1.1)",
     "ev": 1.1,
-    "rins": 6383022,
-    "gal": 5802721
+    "rins": 7183987,
+    "gal": 6530869
    },
    {
     "d": "D5",
     "fuel": "Non-cellulosic Ethanol (EV 1.0)",
     "ev": 1.0,
-    "rins": 26570056,
-    "gal": 26570056
+    "rins": 29545786,
+    "gal": 29545786
    },
    {
     "d": "D5",
     "fuel": "Non-ester Renewable Diesel (EV 1.7)",
     "ev": 1.7,
-    "rins": 100177170,
-    "gal": 58927745
+    "rins": 116976561,
+    "gal": 68809739
    },
    {
     "d": "D5",
     "fuel": "Renewable Compressed Natural Gas - CNG",
     "ev": null,
-    "rins": 804667,
-    "gal": 804667
+    "rins": 899697,
+    "gal": 899697
    },
    {
     "d": "D5",
     "fuel": "Renewable Heating Oil (EV 1.6)",
     "ev": 1.6,
-    "rins": 3508227,
-    "gal": 2192637
+    "rins": 4010961,
+    "gal": 2506846
    },
    {
     "d": "D5",
     "fuel": "Renewable Naphtha (EV 1.4)",
     "ev": 1.4,
-    "rins": 64307882,
-    "gal": 45934202
+    "rins": 72558090,
+    "gal": 51827208
    },
    {
     "d": "D5",
     "fuel": "Renewable Naphtha (EV 1.5)",
     "ev": 1.5,
-    "rins": 35783714,
-    "gal": 23855619
+    "rins": 38988823,
+    "gal": 25992351
    },
    {
     "d": "D5",
     "fuel": "Renewable Natural Gas - RNG",
     "ev": null,
-    "rins": 430145,
-    "gal": 430145
+    "rins": 482759,
+    "gal": 482759
    },
    {
     "d": "D4",
     "fuel": "Biodiesel (EV 1.5)",
     "ev": 1.5,
-    "rins": 1957240794,
-    "gal": 1304810459
+    "rins": 2190331255,
+    "gal": 1460202476
    },
    {
     "d": "D4",
     "fuel": "Non-ester Renewable Diesel (EV 1.7)",
     "ev": 1.7,
-    "rins": 4546428799,
-    "gal": 2674369401
+    "rins": 4982787377,
+    "gal": 2931050878
    },
    {
     "d": "D4",
     "fuel": "Renewable Jet Fuel (EV 1.6)",
     "ev": 1.6,
-    "rins": 419835880,
-    "gal": 262397413
+    "rins": 476180771,
+    "gal": 297612969
    },
    {
     "d": "D3",
     "fuel": "Cellulosic Ethanol (EV 1.0)",
     "ev": 1.0,
-    "rins": 81917859,
-    "gal": 81917859
+    "rins": 91865359,
+    "gal": 91865359
    },
    {
     "d": "D3",
     "fuel": "Renewable Compressed Natural Gas - CNG",
     "ev": null,
-    "rins": 642603,
-    "gal": 642603
+    "rins": 734478,
+    "gal": 734478
    },
    {
     "d": "D3",
     "fuel": "Renewable Natural Gas - RNG",
     "ev": null,
-    "rins": 1062411940,
-    "gal": 1062411940
+    "rins": 1198177550,
+    "gal": 1198177550
    },
    {
     "d": "D7",
@@ -4931,8 +4951,8 @@
     "d": "D6",
     "fuel": "Non-cellulosic Ethanol (EV 1.0)",
     "ev": 1.0,
-    "rins": 12397390827,
-    "gal": 12397390827
+    "rins": 13646983528,
+    "gal": 13646983528
    }
   ]
  },
@@ -5131,16 +5151,16 @@
   },
   "2025": {
    "D3": {
-    "domestic": 1247625984.0,
+    "domestic": 1247655346.0,
     "importer": 43985035.0,
     "foreign": 0.0,
-    "total": 1291611019.0
+    "total": 1291640381.0
    },
    "D4": {
-    "domestic": 6830051780.0,
+    "domestic": 6830060695.0,
     "importer": 201192679.0,
     "foreign": 103470855.0,
-    "total": 7134715314.0
+    "total": 7134724229.0
    },
    "D5": {
     "domestic": 279164572.0,
@@ -5149,10 +5169,10 @@
     "total": 279164572.0
    },
    "D6": {
-    "domestic": 14652184199.0,
+    "domestic": 14652219538.0,
     "importer": 14514567.0,
     "foreign": 0.0,
-    "total": 14666698766.0
+    "total": 14666734105.0
    },
    "D7": {
     "domestic": 0.0,
@@ -5163,28 +5183,28 @@
   },
   "2026": {
    "D3": {
-    "domestic": 1103352206.0,
-    "importer": 41620196.0,
+    "domestic": 1244390333.0,
+    "importer": 46387054.0,
     "foreign": 0.0,
-    "total": 1144972402.0
+    "total": 1290777387.0
    },
    "D4": {
-    "domestic": 6717286414.0,
-    "importer": 124628686.0,
-    "foreign": 81590373.0,
-    "total": 6923505473.0
+    "domestic": 7381104646.0,
+    "importer": 177786371.0,
+    "foreign": 90408386.0,
+    "total": 7649299403.0
    },
    "D5": {
-    "domestic": 237964883.0,
+    "domestic": 270646664.0,
     "importer": 0.0,
     "foreign": 0.0,
-    "total": 237964883.0
+    "total": 270646664.0
    },
    "D6": {
-    "domestic": 12384665130.0,
-    "importer": 12725697.0,
+    "domestic": 13632983876.0,
+    "importer": 13999652.0,
     "foreign": 0.0,
-    "total": 12397390827.0
+    "total": 13646983528.0
    },
    "D7": {
     "domestic": 0.0,
@@ -5238,9 +5258,9 @@
    },
    "D6": {
     "assigned_generated": 14839040434.0,
-    "assigned_retired": 116173961.0,
+    "assigned_retired": 116192966.0,
     "assigned_locked": 19973.0,
-    "assigned_unlocked": 2446679.0,
+    "assigned_unlocked": 2427674.0,
     "separated_generated": 0.0,
     "separated_retired": 14714452580.0,
     "separated_locked": 0.0,
@@ -5264,9 +5284,9 @@
     "assigned_locked": 1072793.0,
     "assigned_unlocked": 82065.0,
     "separated_generated": 0.0,
-    "separated_retired": 9160663759.0,
+    "separated_retired": 9160661095.0,
     "separated_locked": 22005.0,
-    "separated_unlocked": 1382377.0
+    "separated_unlocked": 1385041.0
    },
    "D3": {
     "assigned_generated": 1017137710.0,
@@ -5290,9 +5310,9 @@
    },
    "D6": {
     "assigned_generated": 14906924122.0,
-    "assigned_retired": 21369879.0,
+    "assigned_retired": 21501823.0,
     "assigned_locked": 12118.0,
-    "assigned_unlocked": 2788987.0,
+    "assigned_unlocked": 2657043.0,
     "separated_generated": 0.0,
     "separated_retired": 14881616138.0,
     "separated_locked": 137424.0,
@@ -5311,24 +5331,24 @@
     "separated_unlocked": 42286101.0
    },
    "D4": {
-    "assigned_generated": 7134715314.0,
-    "assigned_retired": 10046235.0,
+    "assigned_generated": 7134724229.0,
+    "assigned_retired": 10116403.0,
     "assigned_locked": 2433236.0,
-    "assigned_unlocked": 1566801.0,
+    "assigned_unlocked": 1291010.0,
     "separated_generated": 0.0,
-    "separated_retired": 5740297079.0,
+    "separated_retired": 5741964150.0,
     "separated_locked": 3538063.0,
-    "separated_unlocked": 1376833900.0
+    "separated_unlocked": 1375381367.0
    },
    "D3": {
-    "assigned_generated": 1291611019.0,
-    "assigned_retired": 85227017.0,
-    "assigned_locked": 607398.0,
-    "assigned_unlocked": 524310.0,
+    "assigned_generated": 1291640381.0,
+    "assigned_retired": 85227021.0,
+    "assigned_locked": 472882.0,
+    "assigned_unlocked": 673292.0,
     "separated_generated": 0.0,
-    "separated_retired": 1070868460.0,
-    "separated_locked": 381942.0,
-    "separated_unlocked": 134001892.0
+    "separated_retired": 1070894246.0,
+    "separated_locked": 392422.0,
+    "separated_unlocked": 133980518.0
    },
    "D7": {
     "assigned_generated": 236790.0,
@@ -5341,46 +5361,46 @@
     "separated_unlocked": 0.0
    },
    "D6": {
-    "assigned_generated": 14666698766.0,
-    "assigned_retired": 8298407.0,
+    "assigned_generated": 14666734105.0,
+    "assigned_retired": 8842058.0,
     "assigned_locked": 0.0,
-    "assigned_unlocked": 16279476.0,
+    "assigned_unlocked": 13710398.0,
     "separated_generated": 0.0,
-    "separated_retired": 12547662962.0,
+    "separated_retired": 12549936847.0,
     "separated_locked": 4981768.0,
-    "separated_unlocked": 2089476153.0
+    "separated_unlocked": 2089263034.0
    }
   },
   "2026": {
    "D5": {
-    "assigned_generated": 237964883.0,
+    "assigned_generated": 270646664.0,
     "assigned_retired": 423665.0,
     "assigned_locked": 1.0,
-    "assigned_unlocked": 24583042.0,
+    "assigned_unlocked": 28131507.0,
     "separated_generated": 0.0,
-    "separated_retired": 31566403.0,
-    "separated_locked": 14202488.0,
-    "separated_unlocked": 167189284.0
+    "separated_retired": 31754013.0,
+    "separated_locked": 14684076.0,
+    "separated_unlocked": 195653402.0
    },
    "D4": {
-    "assigned_generated": 6923505473.0,
-    "assigned_retired": 5334105.0,
-    "assigned_locked": 42185424.0,
-    "assigned_unlocked": 425804050.0,
+    "assigned_generated": 7649299403.0,
+    "assigned_retired": 5662332.0,
+    "assigned_locked": 7414440.0,
+    "assigned_unlocked": 439662728.0,
     "separated_generated": 0.0,
-    "separated_retired": 647099411.0,
-    "separated_locked": 61700802.0,
-    "separated_unlocked": 5741381681.0
+    "separated_retired": 656940761.0,
+    "separated_locked": 63749507.0,
+    "separated_unlocked": 6475869635.0
    },
    "D3": {
-    "assigned_generated": 1144972402.0,
-    "assigned_retired": 54953192.0,
-    "assigned_locked": 25793727.0,
-    "assigned_unlocked": 170234434.0,
+    "assigned_generated": 1290777387.0,
+    "assigned_retired": 70532302.0,
+    "assigned_locked": 8181092.0,
+    "assigned_unlocked": 211226931.0,
     "separated_generated": 0.0,
-    "separated_retired": 644641.0,
-    "separated_locked": 6578403.0,
-    "separated_unlocked": 886768005.0
+    "separated_retired": 721698.0,
+    "separated_locked": 8340215.0,
+    "separated_unlocked": 991775149.0
    },
    "D7": {
     "assigned_generated": 9226.0,
@@ -5393,16 +5413,16 @@
     "separated_unlocked": 9226.0
    },
    "D6": {
-    "assigned_generated": 12397390827.0,
-    "assigned_retired": 6067150.0,
-    "assigned_locked": 598790.0,
-    "assigned_unlocked": 810302709.0,
+    "assigned_generated": 13646983528.0,
+    "assigned_retired": 7483412.0,
+    "assigned_locked": 713328.0,
+    "assigned_unlocked": 1005926413.0,
     "separated_generated": 0.0,
-    "separated_retired": 459910037.0,
-    "separated_locked": 92536496.0,
-    "separated_unlocked": 11027975645.0
+    "separated_retired": 498595244.0,
+    "separated_locked": 100867357.0,
+    "separated_unlocked": 12033397774.0
    }
   }
  },
- "asof": "2026-10"
+ "asof": "2026-11"
 }

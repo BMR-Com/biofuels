@@ -204,11 +204,11 @@
      "Production": 0.0
     },
     "2025": {
-     "Domestic Consumption": 103.0,
+     "Domestic Consumption": 108.0,
      "Ending Stocks": 0.0,
-     "Exports": 2.0,
-     "Food Use Dom. Cons.": 103.0,
-     "Imports": 105.0,
+     "Exports": 3.0,
+     "Food Use Dom. Cons.": 108.0,
+     "Imports": 111.0,
      "Industrial Dom. Cons.": 0.0,
      "Production": 0.0
     },
@@ -534,20 +534,20 @@
      "Production": 305.0
     },
     "2025": {
-     "Domestic Consumption": 8350.0,
-     "Ending Stocks": 1888.0,
-     "Exports": 65.0,
-     "Food Use Dom. Cons.": 7750.0,
-     "Imports": 8100.0,
+     "Domestic Consumption": 8295.0,
+     "Ending Stocks": 1887.0,
+     "Exports": 66.0,
+     "Food Use Dom. Cons.": 7695.0,
+     "Imports": 8045.0,
      "Industrial Dom. Cons.": 600.0,
      "Production": 305.0
     },
     "2026": {
-     "Domestic Consumption": 8800.0,
-     "Ending Stocks": 1743.0,
+     "Domestic Consumption": 8650.0,
+     "Ending Stocks": 1692.0,
      "Exports": 50.0,
-     "Food Use Dom. Cons.": 8150.0,
-     "Imports": 8400.0,
+     "Food Use Dom. Cons.": 8000.0,
+     "Imports": 8200.0,
      "Industrial Dom. Cons.": 650.0,
      "Production": 305.0
     }
@@ -755,8 +755,8 @@
     },
     "2025": {
      "Domestic Consumption": 4550.0,
-     "Ending Stocks": 3311.0,
-     "Exports": 15709.0,
+     "Ending Stocks": 3335.0,
+     "Exports": 15685.0,
      "Food Use Dom. Cons.": 970.0,
      "Imports": 652.0,
      "Industrial Dom. Cons.": 3450.0,
@@ -764,7 +764,7 @@
     },
     "2026": {
      "Domestic Consumption": 4610.0,
-     "Ending Stocks": 2501.0,
+     "Ending Stocks": 2525.0,
      "Exports": 16200.0,
      "Food Use Dom. Cons.": 980.0,
      "Imports": 400.0,
@@ -974,19 +974,19 @@
      "Production": 78914.0
     },
     "2025": {
-     "Domestic Consumption": 77224.0,
-     "Ending Stocks": 15205.0,
-     "Exports": 46756.0,
-     "Food Use Dom. Cons.": 48876.0,
-     "Imports": 42144.0,
+     "Domestic Consumption": 77076.0,
+     "Ending Stocks": 15178.0,
+     "Exports": 46777.0,
+     "Food Use Dom. Cons.": 48728.0,
+     "Imports": 41990.0,
      "Industrial Dom. Cons.": 27558.0,
      "Production": 82100.0
     },
     "2026": {
-     "Domestic Consumption": 78011.0,
-     "Ending Stocks": 13771.0,
+     "Domestic Consumption": 78071.0,
+     "Ending Stocks": 13684.0,
      "Exports": 43747.0,
-     "Food Use Dom. Cons.": 49141.0,
+     "Food Use Dom. Cons.": 49201.0,
      "Imports": 41403.0,
      "Industrial Dom. Cons.": 28255.0,
      "Production": 78921.0
@@ -1417,16 +1417,16 @@
     },
     "2025": {
      "Domestic Consumption": 10550.0,
-     "Ending Stocks": 557.0,
+     "Ending Stocks": 567.0,
      "Exports": 650.0,
      "Food Use Dom. Cons.": 3250.0,
-     "Imports": 623.0,
+     "Imports": 633.0,
      "Industrial Dom. Cons.": 7250.0,
      "Production": 10836.0
     },
     "2026": {
      "Domestic Consumption": 10750.0,
-     "Ending Stocks": 593.0,
+     "Ending Stocks": 603.0,
      "Exports": 600.0,
      "Food Use Dom. Cons.": 3350.0,
      "Imports": 550.0,
@@ -1527,21 +1527,21 @@
     },
     "2025": {
      "Domestic Consumption": 4080.0,
-     "Ending Stocks": 392.0,
-     "Exports": 15.0,
+     "Ending Stocks": 357.0,
+     "Exports": 14.0,
      "Food Use Dom. Cons.": 4000.0,
-     "Imports": 40.0,
+     "Imports": 42.0,
      "Industrial Dom. Cons.": 80.0,
-     "Production": 4090.0
+     "Production": 4052.0
     },
     "2026": {
-     "Domestic Consumption": 4280.0,
-     "Ending Stocks": 403.0,
+     "Domestic Consumption": 4210.0,
+     "Ending Stocks": 400.0,
      "Exports": 10.0,
-     "Food Use Dom. Cons.": 4200.0,
+     "Food Use Dom. Cons.": 4130.0,
      "Imports": 40.0,
      "Industrial Dom. Cons.": 80.0,
-     "Production": 4261.0
+     "Production": 4223.0
     }
    },
    "Indonesia": {
@@ -1856,22 +1856,22 @@
      "Production": 34281.0
     },
     "2025": {
-     "Domestic Consumption": 35873.0,
-     "Ending Stocks": 3597.0,
-     "Exports": 7903.0,
-     "Food Use Dom. Cons.": 25202.0,
-     "Imports": 7400.0,
+     "Domestic Consumption": 35868.0,
+     "Ending Stocks": 3578.0,
+     "Exports": 7900.0,
+     "Food Use Dom. Cons.": 25197.0,
+     "Imports": 7411.0,
      "Industrial Dom. Cons.": 10245.0,
-     "Production": 36646.0
+     "Production": 36608.0
     },
     "2026": {
-     "Domestic Consumption": 37732.0,
-     "Ending Stocks": 3728.0,
+     "Domestic Consumption": 37662.0,
+     "Ending Stocks": 3741.0,
      "Exports": 8860.0,
-     "Food Use Dom. Cons.": 25969.0,
+     "Food Use Dom. Cons.": 25899.0,
      "Imports": 8475.0,
      "Industrial Dom. Cons.": 11313.0,
-     "Production": 38248.0
+     "Production": 38210.0
     }
    }
   },
@@ -1970,11 +1970,11 @@
     "2025": {
      "Domestic Consumption": 1980.0,
      "Ending Stocks": 253.0,
-     "Exports": 6809.0,
+     "Exports": 6811.0,
      "Food Use Dom. Cons.": 580.0,
      "Imports": 154.0,
      "Industrial Dom. Cons.": 1400.0,
-     "Production": 8565.0
+     "Production": 8567.0
     },
     "2026": {
      "Domestic Consumption": 1990.0,
@@ -2189,8 +2189,8 @@
     },
     "2025": {
      "Domestic Consumption": 680.0,
-     "Ending Stocks": 145.0,
-     "Exports": 156.0,
+     "Ending Stocks": 148.0,
+     "Exports": 153.0,
      "Food Use Dom. Cons.": 200.0,
      "Imports": 476.0,
      "Industrial Dom. Cons.": 480.0,
@@ -2198,7 +2198,7 @@
     },
     "2026": {
      "Domestic Consumption": 750.0,
-     "Ending Stocks": 163.0,
+     "Ending Stocks": 166.0,
      "Exports": 135.0,
      "Food Use Dom. Cons.": 250.0,
      "Imports": 575.0,
@@ -2400,29 +2400,29 @@
     },
     "2024": {
      "Domestic Consumption": 3005.0,
-     "Ending Stocks": 629.0,
-     "Exports": 708.0,
+     "Ending Stocks": 657.0,
+     "Exports": 702.0,
      "Food Use Dom. Cons.": 1550.0,
-     "Imports": 757.0,
+     "Imports": 779.0,
      "Industrial Dom. Cons.": 1400.0,
      "Production": 2926.0
     },
     "2025": {
-     "Domestic Consumption": 2980.0,
-     "Ending Stocks": 574.0,
-     "Exports": 750.0,
-     "Food Use Dom. Cons.": 1675.0,
-     "Imports": 825.0,
-     "Industrial Dom. Cons.": 1250.0,
-     "Production": 2850.0
+     "Domestic Consumption": 3080.0,
+     "Ending Stocks": 687.0,
+     "Exports": 679.0,
+     "Food Use Dom. Cons.": 1725.0,
+     "Imports": 901.0,
+     "Industrial Dom. Cons.": 1300.0,
+     "Production": 2888.0
     },
     "2026": {
-     "Domestic Consumption": 2630.0,
-     "Ending Stocks": 614.0,
+     "Domestic Consumption": 2730.0,
+     "Ending Stocks": 627.0,
      "Exports": 800.0,
-     "Food Use Dom. Cons.": 1375.0,
+     "Food Use Dom. Cons.": 1425.0,
      "Imports": 650.0,
-     "Industrial Dom. Cons.": 1200.0,
+     "Industrial Dom. Cons.": 1250.0,
      "Production": 2820.0
     }
    },
@@ -2519,18 +2519,18 @@
     },
     "2025": {
      "Domestic Consumption": 7300.0,
-     "Ending Stocks": 1665.0,
-     "Exports": 35.0,
+     "Ending Stocks": 1739.0,
+     "Exports": 38.0,
      "Food Use Dom. Cons.": 7300.0,
-     "Imports": 5600.0,
+     "Imports": 5641.0,
      "Industrial Dom. Cons.": 0.0,
-     "Production": 1819.0
+     "Production": 1855.0
     },
     "2026": {
-     "Domestic Consumption": 6800.0,
-     "Ending Stocks": 1669.0,
+     "Domestic Consumption": 6950.0,
+     "Ending Stocks": 1593.0,
      "Exports": 15.0,
-     "Food Use Dom. Cons.": 6800.0,
+     "Food Use Dom. Cons.": 6950.0,
      "Imports": 5000.0,
      "Industrial Dom. Cons.": 0.0,
      "Production": 1819.0
@@ -2738,13 +2738,13 @@
      "Production": 90.0
     },
     "2025": {
-     "Domestic Consumption": 44.0,
+     "Domestic Consumption": 61.0,
      "Ending Stocks": 5.0,
-     "Exports": 130.0,
-     "Food Use Dom. Cons.": 44.0,
-     "Imports": 90.0,
+     "Exports": 131.0,
+     "Food Use Dom. Cons.": 61.0,
+     "Imports": 106.0,
      "Industrial Dom. Cons.": 0.0,
-     "Production": 83.0
+     "Production": 85.0
     },
     "2026": {
      "Domestic Consumption": 72.0,
@@ -2851,19 +2851,19 @@
      "Domestic Consumption": 13794.0,
      "Ending Stocks": 661.0,
      "Exports": 445.0,
-     "Food Use Dom. Cons.": 7035.0,
+     "Food Use Dom. Cons.": 7068.0,
      "Imports": 239.0,
-     "Industrial Dom. Cons.": 6759.0,
+     "Industrial Dom. Cons.": 6726.0,
      "Production": 13869.0
     },
     "2026": {
-     "Domestic Consumption": 14972.0,
-     "Ending Stocks": 770.0,
+     "Domestic Consumption": 14949.0,
+     "Ending Stocks": 765.0,
      "Exports": 181.0,
-     "Food Use Dom. Cons.": 6898.0,
+     "Food Use Dom. Cons.": 6875.0,
      "Imports": 318.0,
      "Industrial Dom. Cons.": 8074.0,
-     "Production": 14944.0
+     "Production": 14916.0
     }
    },
    "World": {
@@ -2913,26 +2913,26 @@
      "Production": 58911.0
     },
     "2020": {
-     "Domestic Consumption": 58937.0,
-     "Ending Stocks": 5943.0,
+     "Domestic Consumption": 58947.0,
+     "Ending Stocks": 5942.0,
      "Exports": 12605.0,
-     "Food Use Dom. Cons.": 47458.0,
+     "Food Use Dom. Cons.": 47468.0,
      "Imports": 11760.0,
      "Industrial Dom. Cons.": 11399.0,
-     "Production": 60061.0
+     "Production": 60070.0
     },
     "2021": {
      "Domestic Consumption": 59726.0,
-     "Ending Stocks": 5304.0,
+     "Ending Stocks": 5299.0,
      "Exports": 12429.0,
      "Food Use Dom. Cons.": 47585.0,
      "Imports": 11510.0,
      "Industrial Dom. Cons.": 12076.0,
-     "Production": 60006.0
+     "Production": 60002.0
     },
     "2022": {
      "Domestic Consumption": 59394.0,
-     "Ending Stocks": 5882.0,
+     "Ending Stocks": 5877.0,
      "Exports": 11742.0,
      "Food Use Dom. Cons.": 46661.0,
      "Imports": 10976.0,
@@ -2941,39 +2941,39 @@
     },
     "2023": {
      "Domestic Consumption": 62924.0,
-     "Ending Stocks": 5690.0,
+     "Ending Stocks": 5694.0,
      "Exports": 11812.0,
      "Food Use Dom. Cons.": 47597.0,
      "Imports": 10531.0,
      "Industrial Dom. Cons.": 15267.0,
-     "Production": 64013.0
+     "Production": 64022.0
     },
     "2024": {
-     "Domestic Consumption": 68243.0,
-     "Ending Stocks": 6451.0,
-     "Exports": 15258.0,
-     "Food Use Dom. Cons.": 52717.0,
-     "Imports": 14184.0,
+     "Domestic Consumption": 68238.0,
+     "Ending Stocks": 6492.0,
+     "Exports": 15252.0,
+     "Food Use Dom. Cons.": 52712.0,
+     "Imports": 14206.0,
      "Industrial Dom. Cons.": 15441.0,
-     "Production": 70078.0
+     "Production": 70082.0
     },
     "2025": {
-     "Domestic Consumption": 72176.0,
-     "Ending Stocks": 6235.0,
-     "Exports": 15545.0,
-     "Food Use Dom. Cons.": 54832.0,
-     "Imports": 13889.0,
-     "Industrial Dom. Cons.": 17259.0,
-     "Production": 73616.0
+     "Domestic Consumption": 72344.0,
+     "Ending Stocks": 6466.0,
+     "Exports": 15498.0,
+     "Food Use Dom. Cons.": 54983.0,
+     "Imports": 14091.0,
+     "Industrial Dom. Cons.": 17276.0,
+     "Production": 73725.0
     },
     "2026": {
-     "Domestic Consumption": 73604.0,
-     "Ending Stocks": 6528.0,
-     "Exports": 15099.0,
-     "Food Use Dom. Cons.": 54557.0,
-     "Imports": 13710.0,
-     "Industrial Dom. Cons.": 18962.0,
-     "Production": 75286.0
+     "Domestic Consumption": 73858.0,
+     "Ending Stocks": 6507.0,
+     "Exports": 15144.0,
+     "Food Use Dom. Cons.": 54774.0,
+     "Imports": 13712.0,
+     "Industrial Dom. Cons.": 18999.0,
+     "Production": 75331.0
     }
    }
   },
@@ -3502,30 +3502,30 @@
     },
     "2024": {
      "Domestic Consumption": 5213.0,
-     "Ending Stocks": 418.0,
-     "Exports": 691.0,
+     "Ending Stocks": 406.0,
+     "Exports": 692.0,
      "Food Use Dom. Cons.": 4725.0,
-     "Imports": 2411.0,
+     "Imports": 2400.0,
      "Industrial Dom. Cons.": 475.0,
      "Production": 3212.0
     },
     "2025": {
-     "Domestic Consumption": 4938.0,
-     "Ending Stocks": 379.0,
-     "Exports": 700.0,
-     "Food Use Dom. Cons.": 4450.0,
-     "Imports": 2300.0,
+     "Domestic Consumption": 4888.0,
+     "Ending Stocks": 311.0,
+     "Exports": 755.0,
+     "Food Use Dom. Cons.": 4400.0,
+     "Imports": 2249.0,
      "Industrial Dom. Cons.": 475.0,
      "Production": 3299.0
     },
     "2026": {
-     "Domestic Consumption": 5488.0,
-     "Ending Stocks": 487.0,
+     "Domestic Consumption": 5463.0,
+     "Ending Stocks": 486.0,
      "Exports": 850.0,
-     "Food Use Dom. Cons.": 4925.0,
+     "Food Use Dom. Cons.": 4900.0,
      "Imports": 2600.0,
      "Industrial Dom. Cons.": 550.0,
-     "Production": 3846.0
+     "Production": 3888.0
     }
    },
    "India": {
@@ -3612,28 +3612,28 @@
     },
     "2024": {
      "Domestic Consumption": 2900.0,
-     "Ending Stocks": 522.0,
+     "Ending Stocks": 550.0,
      "Exports": 55.0,
      "Food Use Dom. Cons.": 2900.0,
      "Imports": 2905.0,
      "Industrial Dom. Cons.": 0.0,
-     "Production": 38.0
+     "Production": 66.0
     },
     "2025": {
-     "Domestic Consumption": 3070.0,
-     "Ending Stocks": 400.0,
-     "Exports": 90.0,
-     "Food Use Dom. Cons.": 3070.0,
-     "Imports": 3000.0,
+     "Domestic Consumption": 3015.0,
+     "Ending Stocks": 429.0,
+     "Exports": 96.0,
+     "Food Use Dom. Cons.": 3015.0,
+     "Imports": 2910.0,
      "Industrial Dom. Cons.": 0.0,
-     "Production": 38.0
+     "Production": 80.0
     },
     "2026": {
-     "Domestic Consumption": 3630.0,
-     "Ending Stocks": 598.0,
+     "Domestic Consumption": 3480.0,
+     "Ending Stocks": 427.0,
      "Exports": 60.0,
-     "Food Use Dom. Cons.": 3630.0,
-     "Imports": 3850.0,
+     "Food Use Dom. Cons.": 3480.0,
+     "Imports": 3500.0,
      "Industrial Dom. Cons.": 0.0,
      "Production": 38.0
     }
@@ -3804,17 +3804,17 @@
      "Production": 19005.0
     },
     "2021": {
-     "Domestic Consumption": 17524.0,
-     "Ending Stocks": 2761.0,
+     "Domestic Consumption": 17519.0,
+     "Ending Stocks": 2766.0,
      "Exports": 11220.0,
-     "Food Use Dom. Cons.": 16425.0,
+     "Food Use Dom. Cons.": 16420.0,
      "Imports": 9714.0,
      "Industrial Dom. Cons.": 1017.0,
      "Production": 19679.0
     },
     "2022": {
      "Domestic Consumption": 19550.0,
-     "Ending Stocks": 3223.0,
+     "Ending Stocks": 3228.0,
      "Exports": 14313.0,
      "Food Use Dom. Cons.": 18386.0,
      "Imports": 12613.0,
@@ -3822,40 +3822,40 @@
      "Production": 21712.0
     },
     "2023": {
-     "Domestic Consumption": 21068.0,
+     "Domestic Consumption": 21073.0,
      "Ending Stocks": 2891.0,
      "Exports": 15343.0,
-     "Food Use Dom. Cons.": 19893.0,
+     "Food Use Dom. Cons.": 19898.0,
      "Imports": 13960.0,
      "Industrial Dom. Cons.": 1087.0,
      "Production": 22119.0
     },
     "2024": {
-     "Domestic Consumption": 19102.0,
-     "Ending Stocks": 2547.0,
-     "Exports": 13662.0,
-     "Food Use Dom. Cons.": 18002.0,
-     "Imports": 12006.0,
+     "Domestic Consumption": 19127.0,
+     "Ending Stocks": 2592.0,
+     "Exports": 13674.0,
+     "Food Use Dom. Cons.": 18027.0,
+     "Imports": 12060.0,
      "Industrial Dom. Cons.": 1012.0,
-     "Production": 20414.0
+     "Production": 20442.0
     },
     "2025": {
-     "Domestic Consumption": 19056.0,
-     "Ending Stocks": 2381.0,
-     "Exports": 13586.0,
-     "Food Use Dom. Cons.": 17966.0,
-     "Imports": 11361.0,
+     "Domestic Consumption": 19096.0,
+     "Ending Stocks": 2454.0,
+     "Exports": 13758.0,
+     "Food Use Dom. Cons.": 18006.0,
+     "Imports": 11568.0,
      "Industrial Dom. Cons.": 1012.0,
-     "Production": 21115.0
+     "Production": 21148.0
     },
     "2026": {
-     "Domestic Consumption": 21766.0,
-     "Ending Stocks": 2835.0,
-     "Exports": 15723.0,
-     "Food Use Dom. Cons.": 20601.0,
-     "Imports": 14193.0,
+     "Domestic Consumption": 21451.0,
+     "Ending Stocks": 2628.0,
+     "Exports": 15023.0,
+     "Food Use Dom. Cons.": 20286.0,
+     "Imports": 13493.0,
      "Industrial Dom. Cons.": 1087.0,
-     "Production": 23750.0
+     "Production": 23155.0
     }
    }
   }
