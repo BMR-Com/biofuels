@@ -20,4 +20,5 @@ jobs:
       - continue-on-error: true
         run: python pipelines/trade.py
       - name: commit
-        run: pipelines/commit.sh "trade: $(date -u +%F)"
+        run: |
+          pipelines/commit.sh "trade: $(date -u +%F)"
