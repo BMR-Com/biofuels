@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 00:58",
+ "updated": "2026-12-28 01:14",
  "prices": {
   "ZL": {
    "close": 58.49,
@@ -11,7 +11,7 @@
    "stale": false
   },
   "ZS": {
-   "close": 1276.5,
+   "close": 1279.0,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "c/bu",
@@ -47,7 +47,7 @@
    "stale": false
   },
   "HO": {
-   "close": 3.1708,
+   "close": 3.1781,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "$/gal",
@@ -56,7 +56,7 @@
    "stale": false
   },
   "RB": {
-   "close": 2.4223,
+   "close": 2.4259,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "$/gal",
@@ -65,12 +65,12 @@
    "stale": false
   },
   "CL": {
-   "close": 81.29,
-   "date": "2026-12-23",
+   "close": 80.63,
+   "date": "2026-12-24",
    "contract": "c1",
    "unit": "$/bbl",
    "desc": "NYMEX WTI crude",
-   "prev": 84.34,
+   "prev": 81.29,
    "stale": false
   },
   "CU": {
@@ -200,21 +200,21 @@
    "stale": true
   },
   "USDMYR": {
-   "close": 4.153,
+   "close": 4.152,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "USDMYR",
    "stale": false
   },
   "USDCAD": {
-   "close": 1.43356,
+   "close": 1.4344,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "USDCAD",
    "stale": false
   },
   "EURUSD": {
-   "close": 1.07091,
+   "close": 1.0699,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "EURUSD",

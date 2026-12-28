@@ -2,3 +2,4 @@
 {"t": "2026-12-28 00:46 UTC", "source": "us_imports", "ok": false, "asof": null, "detail": "FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/us-commodity-desk/data/energy/biofuels_trade.json'"}
 {"t": "2026-12-28 00:51 UTC", "source": "us_imports", "ok": false, "asof": null, "detail": "FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/us-commodity-desk/data/energy/biofuels_trade.json'"}
 {"t": "2026-12-28 00:58 UTC", "source": "us_imports", "ok": false, "asof": null, "detail": "HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/BMR-Com/US-commodity-desk/main/data/energy/biofuels_trade.json"}
+{"t": "2026-12-28 01:14 UTC", "source": "us_imports", "ok": false, "asof": null, "detail": "HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/BMR-Com/US-commodity-desk/main/data/energy/biofuels_trade.json"}

@@ -1,3 +1,4 @@
 {"t": "2026-12-28 00:46 UTC", "source": "soyoil_wasde", "ok": true, "asof": "2026-12", "detail": ""}
 {"t": "2026-12-28 00:51 UTC", "source": "soyoil_wasde", "ok": true, "asof": "2026-12", "detail": ""}
 {"t": "2026-12-28 00:58 UTC", "source": "soyoil_wasde", "ok": false, "asof": null, "detail": "HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/BMR-Com/US-commodity-desk/main/data/wasde/json/Oil,_Soybean.json"}
+{"t": "2026-12-28 01:14 UTC", "source": "soyoil_wasde", "ok": true, "asof": "2026-12", "detail": ""}
