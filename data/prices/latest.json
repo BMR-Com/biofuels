@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28 00:42",
+ "updated": "2026-12-28 00:58",
  "prices": {
   "ZL": {
-   "close": 59.21,
-   "date": "2026-12-24",
-   "contract": "c2",
+   "close": 58.49,
+   "date": "2026-12-23",
+   "contract": "c1",
    "unit": "c/lb",
    "desc": "CBOT soybean oil",
-   "prev": 59.1,
+   "prev": 58.47,
    "stale": false
   },
   "ZS": {
-   "close": 1276.0,
+   "close": 1276.5,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "c/bu",
@@ -20,7 +20,7 @@
    "stale": false
   },
   "ZM": {
-   "close": 346.2,
+   "close": 345.8,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "$/st",
@@ -29,7 +29,7 @@
    "stale": false
   },
   "ZC": {
-   "close": 446.0,
+   "close": 445.75,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "c/bu",
@@ -47,7 +47,7 @@
    "stale": false
   },
   "HO": {
-   "close": 3.1781,
+   "close": 3.1708,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "$/gal",
@@ -56,7 +56,7 @@
    "stale": false
   },
   "RB": {
-   "close": 2.4259,
+   "close": 2.4223,
    "date": "2026-12-24",
    "contract": "c1",
    "unit": "$/gal",
@@ -85,7 +85,7 @@
   "RN4": {
    "close": 1.7424,
    "date": "2026-12-23",
-   "contract": "Z2026",
+   "contract": "c1",
    "unit": "$/RIN",
    "desc": "D4 biomass-based diesel RIN (OPIS)",
    "prev": 1.7464,
@@ -94,7 +94,7 @@
   "RN6": {
    "close": 1.4132,
    "date": "2026-12-23",
-   "contract": "Z2026",
+   "contract": "c1",
    "unit": "$/RIN",
    "desc": "D6 renewable fuel RIN (OPIS)",
    "prev": 1.4088,
@@ -200,21 +200,21 @@
    "stale": true
   },
   "USDMYR": {
-   "close": 4.155,
+   "close": 4.153,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "USDMYR",
    "stale": false
   },
   "USDCAD": {
-   "close": 1.43436,
+   "close": 1.43356,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "USDCAD",
    "stale": false
   },
   "EURUSD": {
-   "close": 1.06981,
+   "close": 1.07091,
    "date": "2026-12-28",
    "unit": "fx",
    "desc": "EURUSD",
