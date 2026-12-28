@@ -1,4 +1,11 @@
 {
+ "data/catchup.json": {
+  "good": 885,
+  "last": "2026-12-28",
+  "received": 53,
+  "since": "2026-12-28",
+  "why": "empty"
+ },
  "data/prices/FBD.csv": {
   "good": 58247,
   "last": "2026-12-28",
