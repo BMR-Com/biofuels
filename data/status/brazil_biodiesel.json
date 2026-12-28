@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-28 00:42 UTC",
- "ok": false,
- "asof": null,
- "last_ok": null,
- "detail": "RuntimeError: no usable ANP file"
+ "checked": "2026-12-28 00:45 UTC",
+ "ok": true,
+ "asof": "2026-11",
+ "last_ok": "2026-12-28 00:45 UTC",
+ "detail": ""
 }
