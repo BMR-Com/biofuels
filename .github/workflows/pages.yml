@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [daily, weekly, monthly]
+    workflows: [daily, weekly, monthly, trade]
     types: [completed]
 permissions: {contents: read, pages: write, id-token: write}
 concurrency: {group: pages, cancel-in-progress: true}

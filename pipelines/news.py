@@ -16,7 +16,7 @@ TOPICS = ['"renewable fuel standard" OR RINs OR "biomass-based diesel"', '"soybe
 KEEP = re.compile(r"\b(RINs?|RFS|renewable fuel|biofuel|biodiesel|renewable diesel|SAF|aviation fuel|45Z|small refiner|SRE|"
                   r"low carbon fuel|LCFS|soy(?:bean)? ?oil|soyoil|crush|palm oil|CPO|canola|rapeseed|cooking oil|UCO|tallow|"
                   r"B40|B50|mandate|blending|feedstock)\b", re.I)
-DROP = re.compile(r"\b(recipe|stock to buy|dividend|shares? (?:rise|fall|jump)|earnings call transcript)\b", re.I)
+DROP = re.compile(r"\b(recipe|stock to buy|dividend|shares? (?:rise|fall|jump)|earnings call transcript|Stock Price|Futures Prices|Subindex|Indices|no-buy)\b|\(U\.S\.: CME\)|:IND\b", re.I)
 
 
 def main():
@@ -40,7 +40,7 @@ def main():
             title = re.sub(r"\s+-\s+(Reuters|Bloomberg(?:\.com)?|WSJ|The Wall Street Journal)$", "", title)
             seen.setdefault(title, {"title": title, "url": link, "source": src.group(1) if src else "", "date": date})
     cut = (dt.date.today() - dt.timedelta(days=45)).isoformat()
-    items = sorted([i for i in seen.values() if i["date"] >= cut], key=lambda i: i["date"], reverse=True)[:80]
+    items = sorted([i for i in seen.values() if i["date"] >= cut and not DROP.search(i["title"])], key=lambda i: i["date"], reverse=True)[:80]
     write_json(DATA / "news" / "news.json", {"updated": str(dt.date.today()), "items": items})
     if not items:
         raise RuntimeError("no headlines")

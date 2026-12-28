@@ -1,31 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>Biofuels Desk — BMR-Com</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
-<link rel="stylesheet" href="assets/style.css?v=1"/>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biofuels Desk · BMR-Com</title>
+<meta name="description" content="Soybean oil, feedstocks, fuel credits and policy in plain words: what a biodiesel plant can afford to pay, how the US mandate is running, and what palm oil is doing. Research use only.">
+<link rel="stylesheet" href="assets/style.css?v=20261228a">
 </head>
-<body>
-<header><div class="header-inner">
-  <div class="brand"><div class="brand-flag">🌱</div><div><div class="brand-title">Biofuels Desk</div>
-  <div class="brand-sub">Soybean oil · feedstocks · RINs · credits · policy</div></div></div>
-  <div class="live-badge"><span class="live-dot"></span><span id="asof">loading…</span></div>
-</div></header>
-<nav id="nav">
-  <a class="nav-btn" href="#overview">Overview</a>
-  <a class="nav-btn" href="#margins">Input / output</a>
-  <a class="nav-btn" href="#rins">RINs &amp; mandate</a>
-  <a class="nav-btn" href="#feedstocks">Feedstocks</a>
-  <a class="nav-btn" href="#credits">LCFS &amp; 45Z</a>
-  <a class="nav-btn" href="#policy">Policy</a>
-  <a class="nav-btn" href="#news">News</a>
-  <a class="nav-btn" href="#primers">Primers</a>
+<body class="desk">
+<div class="topbar"><button id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="side">☰</button><b>Biofuels Desk</b></div>
+<div id="scrim"></div>
+<aside class="side" id="side">
+<div class="brand"><span>BMR-Com</span><b>Biofuels Desk</b></div>
+<nav class="comm" id="nav">
+  <div class="gl">Today</div>
+  <a class="nl" href="#overview"><span>Overview</span></a>
+  <div class="gl">United States</div>
+  <a class="nl" href="#margins"><span>What a plant earns</span></a>
+  <a class="nl" href="#rins"><span>Mandate and credits</span></a>
+  <a class="nl" href="#feedstocks"><span>Oils and fats used</span></a>
+  <a class="nl" href="#credits"><span>State credits and 45Z</span></a>
+  <a class="nl" href="#policy"><span>Policy dates</span></a>
+  <div class="gl">World</div>
+  <a class="nl" href="#world"><span>Palm oil and world oils</span></a>
+  <div class="gl">Reading</div>
+  <a class="nl" href="#news"><span>News</span></a>
+  <a class="nl" href="#primers"><span>Explainers</span></a>
 </nav>
-<main class="page" id="page"></main>
-<div id="err" class="err" hidden></div>
-<script src="assets/app.js?v=1"></script>
+<div class="side-ft"><a href="https://bmr-com.github.io/US-commodity-desk/">US Commodity Desk</a><a href="https://bmr-com.github.io/Brazil--trade/">Softs Desk</a>Research use only, not investment advice.</div>
+</aside>
+<div class="content"><div id="pagehead"></div><main id="page"><p class="soon">Loading…</p></main>
+<footer id="foot"></footer></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="assets/lib.js?v=20261228a"></script>
+<script src="assets/app.js?v=20261228a"></script>
 </body>
 </html>

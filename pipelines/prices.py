@@ -122,13 +122,21 @@ def fetch_all():
         # front = the series with the newest bar (ties: c1); for thin markets this skips a stuck 1!
         best = max(series, key=lambda k: (series[k].index[-1], k == "c1"))
         s = df[best].dropna()
+        extra = OUT.parent / "manual" / "rin_prices.csv"      # settlements added by hand when the free feed runs late
+        if key in ("RN4", "RN6") and extra.exists():
+            m = pd.read_csv(extra).set_index("date")[key].dropna(); m.index = pd.to_datetime(m.index).date
+            m = m[m.index > s.index[-1]]
+            if len(m):
+                s = pd.concat([s, m]); best = "Dec 2026"
+                df = df.reindex(df.index.union(m.index)); df.loc[m.index, best if best in df else "c1"] = m; df.index.name = "date"
+                if best not in df: best = "c1"
         front = df[best] if best == "c1" or "c1" not in df else df[best].combine_first(df["c1"])
         df.insert(0, "close", front)
         df.to_csv(OUT / f"{key}.csv", float_format="%.6g")
         last_d = s.index[-1]
         latest[key] = {"close": float(s.iloc[-1]), "date": str(last_d), "contract": best, "unit": unit, "desc": desc,
                        "prev": float(s.iloc[-2]) if len(s) > 1 else None,
-                       "stale": (today - last_d).days > 6}
+                       "stale": (today - last_d).days > (35 if key in ("RN4", "RN6") else 6)}   # credits quote late on the free feed; the page shows their date
         print(key, best, last_d, s.iloc[-1])
         if key in CURVES:
             pts = []

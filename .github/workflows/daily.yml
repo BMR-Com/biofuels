@@ -23,8 +23,10 @@ jobs:
         continue-on-error: true
         run: |
           python pipelines/prices.py
+          python pipelines/desk_copy.py || true      # EIA, palm, crush, WASDE, funds and rain from the US Commodity Desk
           python models/economics.py
           python models/balance.py
+          python models/insight.py
       - name: news + policy
         if: inputs.only == '' || inputs.only == 'all' || inputs.only == 'news'
         continue-on-error: true

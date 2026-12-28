@@ -48,6 +48,10 @@ def feed_prices(latest):
     out = {"soybean": (zl, "CBOT soybean oil front month")}
     for k, item, lab in (("dco", "dco_ia", "USDA AMS distillers corn oil"), ("tallow", "tallow_bft", "USDA AMS bleachable tallow")):
         v, d = ams_latest(item)
+        if k == "dco":      # Iowa or Illinois, whichever quote is newer
+            v2, d2 = ams_latest("dco_il")
+            if v2 is not None and (d is None or d2 > d):
+                v, d = v2, d2
         out[k] = (v, f"{lab} {d}") if v is not None else ((zl + fb[k]) if zl else None, f"CBOT soybean oil {fb[k]:+.0f}c/lb (desk spread; cash quote missing)")
     out["uco"] = ((zl + fb["uco"]) if zl else None, f"CBOT soybean oil {fb['uco']:+.0f}c/lb (desk spread to Midwest UCO)")
     v, d = ams_latest("yg_mn")
@@ -92,6 +96,16 @@ def stack(p, feeds, ulsd, jet, d4, lcfs, year=2026):
             "ci_carb": p["ci_carb"], "ci_45z": p["ci_45z"]}
 
 
+def with_history(k, s):
+    """Credit prices: week-end closes fill the months the free feed skipped (data/manual/rin_history.csv)."""
+    f = DATA / "manual" / "rin_history.csv"
+    if k not in ("RN4", "RN6") or not f.exists():
+        return s
+    h = pd.read_csv(f, parse_dates=["date"]).set_index("date")[k].dropna()
+    near = [d for d in h.index if not ((s.index >= d - pd.Timedelta(days=6)) & (s.index <= d + pd.Timedelta(days=6))).any()]
+    return pd.concat([s, h[near]]).sort_index()
+
+
 def history():
     """Daily BOHO, D4 x 1.5 and the soy-biodiesel screen margin (ex-45Z, ex-LCFS) from the stored price files."""
     def s(k):
@@ -99,15 +113,15 @@ def history():
         if not f.exists():
             return None
         d = pd.read_csv(f, parse_dates=["date"]).set_index("date")["close"]
-        return d[~d.index.duplicated()]
+        return with_history(k, d[~d.index.duplicated()].dropna())
     zl, ho, d4 = s("ZL"), s("HO"), s("RN4")
     if zl is None or ho is None:
         return {}
-    df = pd.concat({"zl": zl, "ho": ho, "d4": d4} if d4 is not None else {"zl": zl, "ho": ho}, axis=1).dropna(subset=["zl", "ho"])
+    df = pd.concat({"zl": zl, "ho": ho, "d4": d4} if d4 is not None else {"zl": zl, "ho": ho}, axis=1).sort_index().dropna(subset=["zl", "ho"])
     df = df[df.index >= "2016-01-01"]
     df["boho"] = df.zl * 0.075 - df.ho
     if "d4" in df:
-        df["d4"] = df["d4"].ffill(limit=5)
+        df["d4"] = df["d4"].ffill(limit=8)
         df["rin_bd"] = df.d4 * 1.5
         df["soy_bd_margin"] = df.ho + df.rin_bd + A["coproduct_per_gal"]["BD"] - df.zl * A["lb_per_gal"]["BD"] / 100 - A["opex_per_gal"]["BD"]
     df = df.round(4)
@@ -123,6 +137,7 @@ def series():
             continue
         d = pd.read_csv(f, parse_dates=["date"]).set_index("date")["close"].dropna()
         d = d[~d.index.duplicated()]
+        d = with_history(k, d)
         d = d[d.index >= "2019-01-01"]
         if k == "FCPO" and (DATA / "prices" / "USDMYR.csv").exists():
             fx = pd.read_csv(DATA / "prices" / "USDMYR.csv", parse_dates=["date"]).set_index("date")["close"]

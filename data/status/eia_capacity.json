@@ -1,7 +1,0 @@
-{
- "checked": "2026-12-28 00:38 UTC",
- "ok": false,
- "asof": "2026-09",
- "last_ok": "2026-12-03 18:19 UTC",
- "detail": "RuntimeError: https://www.eia.gov/dnav/pet/xls/PET_PNP_CAPBIO_DCU_NUS_M.xls -> HTTP 403"
-}

@@ -7,7 +7,7 @@
   CFTC           fund position in soybean oil -> data/world/cot_zl.json
   NOAA           monthly rain over Sumatra and Kalimantan -> data/world/palm_rain.json
 A block is replaced only by one that reads properly and is not older."""
-import gzip, io, json, sys
+import gzip, io, json, os, sys
 from pathlib import Path
 import pandas as pd
 import requests
@@ -18,6 +18,8 @@ BASE = "https://raw.githubusercontent.com/BMR-Com/US-commodity-desk/main/data/"
 
 
 def raw(p):
+    if os.environ.get('DESK_LOCAL'):      # testing from a local copy
+        return (Path(os.environ['DESK_LOCAL']) / p).read_bytes()
     r = requests.get(BASE + p, timeout=90); r.raise_for_status(); return r.content
 
 

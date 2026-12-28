@@ -41,7 +41,7 @@ jobs:
       - name: EIA monthly
         if: contains(steps.pick.outputs.only, 'eia') || steps.pick.outputs.only == 'all'
         continue-on-error: true
-        run: python pipelines/eia.py feedstocks capacity mer spot
+        run: python pipelines/desk_copy.py
       - name: WASDE + PSD
         if: contains(steps.pick.outputs.only, 'usda') || steps.pick.outputs.only == 'all'
         continue-on-error: true
@@ -53,6 +53,7 @@ jobs:
         run: |
           python models/economics.py
           python models/balance.py
+          python models/insight.py
       - name: commit
         run: |
           pipelines/commit.sh "monthly: $(date -u +%F) ${{ steps.pick.outputs.only }}"

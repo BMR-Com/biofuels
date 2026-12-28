@@ -83,22 +83,22 @@
    "stale": false
   },
   "RN4": {
-   "close": 1.8488,
-   "date": "2026-12-04",
-   "contract": "c1",
+   "close": 1.7424,
+   "date": "2026-12-23",
+   "contract": "Z2026",
    "unit": "$/RIN",
    "desc": "D4 biomass-based diesel RIN (OPIS)",
-   "prev": 1.8995,
-   "stale": true
+   "prev": 1.7464,
+   "stale": false
   },
   "RN6": {
-   "close": 1.5471,
-   "date": "2026-12-04",
-   "contract": "c1",
+   "close": 1.4132,
+   "date": "2026-12-23",
+   "contract": "Z2026",
    "unit": "$/RIN",
    "desc": "D6 renewable fuel RIN (OPIS)",
-   "prev": 1.6102,
-   "stale": true
+   "prev": 1.4088,
+   "stale": false
   },
   "RN3": {
    "close": 2.6656,
