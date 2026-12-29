@@ -1,2 +1,3 @@
 {"t": "2026-12-28 00:42 UTC", "source": "brazil_biodiesel", "ok": false, "asof": null, "detail": "RuntimeError: no usable ANP file"}
 {"t": "2026-12-28 00:45 UTC", "source": "brazil_biodiesel", "ok": true, "asof": "2026-11", "detail": ""}
+{"t": "2026-12-29 00:59 UTC", "source": "brazil_biodiesel", "ok": true, "asof": "2026-11", "detail": ""}
