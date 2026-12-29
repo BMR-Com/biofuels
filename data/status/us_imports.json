@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-28 01:27 UTC",
- "ok": false,
- "asof": null,
- "last_ok": null,
- "detail": "HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/BMR-Com/US-commodity-desk/main/data/energy/biofuels_trade.json"
+ "checked": "2026-12-29 00:39 UTC",
+ "ok": true,
+ "asof": "2026-10",
+ "last_ok": "2026-12-29 00:39 UTC",
+ "detail": ""
 }
