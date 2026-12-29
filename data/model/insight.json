@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-28",
  "view": "Mixed",
  "n_up": 4,
  "n_dn": 3,
- "lead": "Soybean oil is at 58.6\u00a2, down 2% in a month and 34% of the way up its one-year range. A biodiesel plant could pay about 78\u00a2 at today's diesel and credit prices, so plant economics are not what is holding the price back. Policy is the open question: the 2026 mandate is running 0.7 billion credits short, though up to 1.4 billion left over from 2025 could help fill the hole, and EPA has not said whether waived volumes will be added back.",
+ "lead": "Soybean oil is at 58.7\u00a2, down 1% in a month and 34% of the way up its one-year range. A biodiesel plant could pay about 78\u00a2 at today's diesel and credit prices, so plant economics are not what is holding the price back. Policy is the open question: the 2026 mandate is running 0.7 billion credits short, though up to 1.4 billion left over from 2025 could help fill the hole, and EPA has not said whether waived volumes will be added back.",
  "points": [
   {
    "k": "Plant margins",
    "s": 1,
    "t": "A plant can pay 78\u00a2 for oil that costs 59\u00a2",
-   "x": "Diesel is worth 42\u00a2 a pound of oil and credits another 35\u00a2. The 20\u00a2 cushion says plants want more oil, not less."
+   "x": "Diesel is worth 42\u00a2 a pound of oil and credits another 35\u00a2. The 19\u00a2 cushion says plants want more oil, not less."
   },
   {
    "k": "Mandate",
@@ -70,7 +70,7 @@
   "parts": [
    [
     "Diesel value",
-    42.4
+    42.3
    ],
    [
     "D4 credits",
@@ -89,10 +89,10 @@
     -6.7
    ]
   ],
-  "can_pay": 78.1,
-  "price": 58.62,
-  "gap": 19.5,
-  "no_tax": 71.6,
+  "can_pay": 78.0,
+  "price": 58.68,
+  "gap": 19.3,
+  "no_tax": 71.4,
   "hist": [
    [
     "2024-06-28",
@@ -390,19 +390,19 @@
    ],
    [
     "2025-10-17",
-    44.6,
+    44.7,
     51.1,
     28.8
    ],
    [
     "2025-10-24",
-    46.0,
+    46.1,
     50.3,
-    31.6
+    31.7
    ],
    [
     "2025-10-31",
-    46.2,
+    46.1,
     48.7,
     32.0
    ],
@@ -755,10 +755,16 @@
     44.5
    ],
    [
-    "2026-12-24",
-    71.6,
-    58.6,
-    42.4
+    "2026-12-23",
+    73.1,
+    58.5,
+    43.9
+   ],
+   [
+    "2026-12-28",
+    71.4,
+    58.7,
+    42.3
    ]
   ],
   "d4_date": "2026-12-23",
@@ -828,7 +834,7 @@
   "next_month_need": 0.77,
   "asof": "2026-11"
  },
- "month_chg": -1.6,
+ "month_chg": -1.5,
  "range": [
   48.11,
   79.09

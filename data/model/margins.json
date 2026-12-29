@@ -1,21 +1,21 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-28",
  "inputs": {
-  "ulsd": 3.1781,
+  "ulsd": 3.1695,
   "jet": 2.955,
   "d4": 1.7424,
   "d6": 1.4132,
   "d3": null,
   "lcfs": 90.93,
   "lcfs_src": "CARB weekly average 2026-12-29",
-  "zl_c_lb": 58.62,
-  "boho": 1.2184,
+  "zl_c_lb": 58.68,
+  "boho": 1.2315,
   "d4_minus_d6": 0.3292,
   "rin_bd_per_gal": 2.6136,
-  "boho_cover": 1.3952,
+  "boho_cover": 1.3821,
   "feeds": {
    "soybean": {
-    "c_lb": 58.62,
+    "c_lb": 58.68,
     "src": "CBOT soybean oil front month"
    },
    "dco": {
@@ -23,11 +23,11 @@
     "src": "USDA AMS distillers corn oil 2026-12-18"
    },
    "tallow": {
-    "c_lb": 64.62,
+    "c_lb": 64.68,
     "src": "CBOT soybean oil +6c/lb (desk spread; cash quote missing)"
    },
    "uco": {
-    "c_lb": 60.62,
+    "c_lb": 60.68,
     "src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)"
    },
    "yellow_grease": {
@@ -35,11 +35,11 @@
     "src": "USDA AMS yellow grease 2026-12-18 (reference only)"
    },
    "canola": {
-    "c_lb": 62.62,
+    "c_lb": 62.68,
     "src": "CBOT soybean oil +4c/lb (no free US canola oil cash price)"
    },
    "palm": {
-    "c_lb": 51.67,
+    "c_lb": 52.01,
     "src": "Bursa FCPO converted at USD/MYR (not RFS-eligible; comparison only)"
    },
    "uco_asia": {
@@ -53,19 +53,19 @@
    "id": "soy_bd",
    "label": "Soybean oil biodiesel",
    "fuel": "BD",
-   "feed_c_lb": 58.62,
+   "feed_c_lb": 58.68,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 4.396,
+   "feed_per_gal": 4.401,
    "opex": 0.5,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.5,
    "rin_per_gal": 2.614,
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.289,
    "coproduct": 0.075,
-   "margin_ex_ca": 1.46,
-   "margin_ca": 1.749,
-   "breakeven_d4_ex_ca": 0.769,
+   "margin_ex_ca": 1.447,
+   "margin_ca": 1.736,
+   "breakeven_d4_ex_ca": 0.778,
    "ci_carb": 55,
    "ci_45z": 27
   },
@@ -73,19 +73,19 @@
    "id": "soy_rd",
    "label": "Soybean oil renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 58.62,
+   "feed_c_lb": 58.68,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 4.865,
+   "feed_per_gal": 4.87,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.7,
    "rin_per_gal": 2.962,
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.285,
    "coproduct": 0.1,
-   "margin_ex_ca": 1.165,
-   "margin_ca": 1.45,
-   "breakeven_d4_ex_ca": 1.057,
+   "margin_ex_ca": 1.151,
+   "margin_ca": 1.436,
+   "breakeven_d4_ex_ca": 1.065,
    "ci_carb": 56,
    "ci_45z": 27
   },
@@ -93,19 +93,19 @@
    "id": "canola_rd",
    "label": "Canola oil renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 62.62,
+   "feed_c_lb": 62.68,
    "feed_src": "CBOT soybean oil +4c/lb (no free US canola oil cash price)",
-   "feed_per_gal": 5.197,
+   "feed_per_gal": 5.202,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.7,
    "rin_per_gal": 2.962,
    "z45_per_gal": 0.511,
    "lcfs_per_gal": 0.356,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.854,
-   "margin_ca": 1.21,
-   "breakeven_d4_ex_ca": 1.24,
+   "margin_ex_ca": 0.84,
+   "margin_ca": 1.196,
+   "breakeven_d4_ex_ca": 1.248,
    "ci_carb": 50,
    "ci_45z": 26
   },
@@ -117,15 +117,15 @@
    "feed_src": "USDA AMS distillers corn oil 2026-12-18",
    "feed_per_gal": 5.063,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.7,
    "rin_per_gal": 2.962,
    "z45_per_gal": 0.852,
    "lcfs_per_gal": 0.65,
    "coproduct": 0.1,
-   "margin_ex_ca": 1.329,
-   "margin_ca": 1.98,
-   "breakeven_d4_ex_ca": 0.961,
+   "margin_ex_ca": 1.321,
+   "margin_ca": 1.971,
+   "breakeven_d4_ex_ca": 0.966,
    "ci_carb": 25,
    "ci_45z": 10
   },
@@ -133,19 +133,19 @@
    "id": "tallow_rd",
    "label": "Tallow renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 64.62,
+   "feed_c_lb": 64.68,
    "feed_src": "CBOT soybean oil +6c/lb (desk spread; cash quote missing)",
-   "feed_per_gal": 5.363,
+   "feed_per_gal": 5.368,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.7,
    "rin_per_gal": 2.962,
    "z45_per_gal": 0.788,
    "lcfs_per_gal": 0.509,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.965,
-   "margin_ca": 1.474,
-   "breakeven_d4_ex_ca": 1.175,
+   "margin_ex_ca": 0.951,
+   "margin_ca": 1.46,
+   "breakeven_d4_ex_ca": 1.183,
    "ci_carb": 37,
    "ci_45z": 13
   },
@@ -153,19 +153,19 @@
    "id": "uco_rd",
    "label": "Domestic UCO renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 60.62,
+   "feed_c_lb": 60.68,
    "feed_src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)",
-   "feed_per_gal": 5.031,
+   "feed_per_gal": 5.036,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.7,
    "rin_per_gal": 2.962,
    "z45_per_gal": 0.873,
    "lcfs_per_gal": 0.686,
    "coproduct": 0.1,
-   "margin_ex_ca": 1.382,
-   "margin_ca": 2.068,
-   "breakeven_d4_ex_ca": 0.929,
+   "margin_ex_ca": 1.368,
+   "margin_ca": 2.054,
+   "breakeven_d4_ex_ca": 0.937,
    "ci_carb": 22,
    "ci_45z": 9
   },
@@ -173,19 +173,19 @@
    "id": "uco_imp_rd",
    "label": "Imported UCO renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 60.62,
+   "feed_c_lb": 60.68,
    "feed_src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)",
-   "feed_per_gal": 5.031,
+   "feed_per_gal": 5.036,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.7,
    "rin_per_gal": 2.962,
    "z45_per_gal": 0.0,
    "lcfs_per_gal": 0.686,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.509,
-   "margin_ca": 1.194,
-   "breakeven_d4_ex_ca": 1.443,
+   "margin_ex_ca": 0.495,
+   "margin_ca": 1.181,
+   "breakeven_d4_ex_ca": 1.451,
    "ci_carb": 22,
    "ci_45z": 9
   },
@@ -193,9 +193,9 @@
    "id": "soy_saf",
    "label": "Soybean oil SAF (HEFA)",
    "fuel": "SAF",
-   "feed_c_lb": 58.62,
+   "feed_c_lb": 58.68,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 5.276,
+   "feed_per_gal": 5.281,
    "opex": 0.9,
    "fuel_px": 2.955,
    "ev": 1.6,
@@ -203,9 +203,9 @@
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.278,
    "coproduct": 0.25,
-   "margin_ex_ca": 0.307,
-   "margin_ca": 0.585,
-   "breakeven_d4_ex_ca": 1.551,
+   "margin_ex_ca": 0.302,
+   "margin_ca": 0.579,
+   "breakeven_d4_ex_ca": 1.554,
    "ci_carb": 56,
    "ci_45z": 27
   }
@@ -215,19 +215,19 @@
    "id": "soy_bd",
    "label": "Soybean oil biodiesel",
    "fuel": "BD",
-   "feed_c_lb": 58.62,
+   "feed_c_lb": 58.68,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 4.396,
+   "feed_per_gal": 4.401,
    "opex": 0.5,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.5,
    "rin_per_gal": 2.614,
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.289,
    "coproduct": 0.075,
-   "margin_ex_ca": 1.46,
-   "margin_ca": 1.749,
-   "breakeven_d4_ex_ca": 0.769,
+   "margin_ex_ca": 1.447,
+   "margin_ca": 1.736,
+   "breakeven_d4_ex_ca": 0.778,
    "ci_carb": 55,
    "ci_45z": 27
   },
@@ -235,19 +235,19 @@
    "id": "soy_rd",
    "label": "Soybean oil renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 58.62,
+   "feed_c_lb": 58.68,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 4.865,
+   "feed_per_gal": 4.87,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.5,
    "rin_per_gal": 2.614,
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.285,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.816,
-   "margin_ca": 1.101,
-   "breakeven_d4_ex_ca": 1.198,
+   "margin_ex_ca": 0.803,
+   "margin_ca": 1.088,
+   "breakeven_d4_ex_ca": 1.207,
    "ci_carb": 56,
    "ci_45z": 27
   },
@@ -255,19 +255,19 @@
    "id": "canola_rd",
    "label": "Canola oil renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 62.62,
+   "feed_c_lb": 62.68,
    "feed_src": "CBOT soybean oil +4c/lb (no free US canola oil cash price)",
-   "feed_per_gal": 5.197,
+   "feed_per_gal": 5.202,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.5,
    "rin_per_gal": 2.614,
    "z45_per_gal": 0.511,
    "lcfs_per_gal": 0.356,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.505,
-   "margin_ca": 0.861,
-   "breakeven_d4_ex_ca": 1.405,
+   "margin_ex_ca": 0.492,
+   "margin_ca": 0.848,
+   "breakeven_d4_ex_ca": 1.414,
    "ci_carb": 50,
    "ci_45z": 26
   },
@@ -279,15 +279,15 @@
    "feed_src": "USDA AMS distillers corn oil 2026-12-18",
    "feed_per_gal": 5.063,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.5,
    "rin_per_gal": 2.614,
    "z45_per_gal": 0.852,
    "lcfs_per_gal": 0.65,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.981,
-   "margin_ca": 1.631,
-   "breakeven_d4_ex_ca": 1.089,
+   "margin_ex_ca": 0.972,
+   "margin_ca": 1.623,
+   "breakeven_d4_ex_ca": 1.094,
    "ci_carb": 25,
    "ci_45z": 10
   },
@@ -295,19 +295,19 @@
    "id": "tallow_rd",
    "label": "Tallow renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 64.62,
+   "feed_c_lb": 64.68,
    "feed_src": "CBOT soybean oil +6c/lb (desk spread; cash quote missing)",
-   "feed_per_gal": 5.363,
+   "feed_per_gal": 5.368,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.5,
    "rin_per_gal": 2.614,
    "z45_per_gal": 0.788,
    "lcfs_per_gal": 0.509,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.616,
-   "margin_ca": 1.125,
-   "breakeven_d4_ex_ca": 1.332,
+   "margin_ex_ca": 0.603,
+   "margin_ca": 1.112,
+   "breakeven_d4_ex_ca": 1.341,
    "ci_carb": 37,
    "ci_45z": 13
   },
@@ -315,19 +315,19 @@
    "id": "uco_rd",
    "label": "Domestic UCO renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 60.62,
+   "feed_c_lb": 60.68,
    "feed_src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)",
-   "feed_per_gal": 5.031,
+   "feed_per_gal": 5.036,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.5,
    "rin_per_gal": 2.614,
    "z45_per_gal": 0.873,
    "lcfs_per_gal": 0.686,
    "coproduct": 0.1,
-   "margin_ex_ca": 1.034,
-   "margin_ca": 1.719,
-   "breakeven_d4_ex_ca": 1.053,
+   "margin_ex_ca": 1.02,
+   "margin_ca": 1.706,
+   "breakeven_d4_ex_ca": 1.062,
    "ci_carb": 22,
    "ci_45z": 9
   },
@@ -335,19 +335,19 @@
    "id": "uco_imp_rd",
    "label": "Imported UCO renewable diesel",
    "fuel": "RD",
-   "feed_c_lb": 60.62,
+   "feed_c_lb": 60.68,
    "feed_src": "CBOT soybean oil +2c/lb (desk spread to Midwest UCO)",
-   "feed_per_gal": 5.031,
+   "feed_per_gal": 5.036,
    "opex": 0.7,
-   "fuel_px": 3.1781,
+   "fuel_px": 3.1695,
    "ev": 1.5,
    "rin_per_gal": 2.614,
    "z45_per_gal": 0.0,
    "lcfs_per_gal": 0.686,
    "coproduct": 0.1,
-   "margin_ex_ca": 0.16,
-   "margin_ca": 0.846,
-   "breakeven_d4_ex_ca": 1.636,
+   "margin_ex_ca": 0.147,
+   "margin_ca": 0.832,
+   "breakeven_d4_ex_ca": 1.645,
    "ci_carb": 22,
    "ci_45z": 9
   },
@@ -355,9 +355,9 @@
    "id": "soy_saf",
    "label": "Soybean oil SAF (HEFA)",
    "fuel": "SAF",
-   "feed_c_lb": 58.62,
+   "feed_c_lb": 58.68,
    "feed_src": "CBOT soybean oil front month",
-   "feed_per_gal": 5.276,
+   "feed_per_gal": 5.281,
    "opex": 0.9,
    "fuel_px": 2.955,
    "ev": 1.5,
@@ -365,9 +365,9 @@
    "z45_per_gal": 0.49,
    "lcfs_per_gal": 0.278,
    "coproduct": 0.25,
-   "margin_ex_ca": 0.133,
-   "margin_ca": 0.41,
-   "breakeven_d4_ex_ca": 1.654,
+   "margin_ex_ca": 0.127,
+   "margin_ca": 0.405,
+   "breakeven_d4_ex_ca": 1.658,
    "ci_carb": 56,
    "ci_45z": 27
   }
@@ -11205,8 +11205,8 @@
     58.49
    ],
    [
-    "2026-12-24",
-    58.62
+    "2026-12-28",
+    58.68
    ]
   ],
   "ho": [
@@ -17912,87 +17912,87 @@
    ],
    [
     "2022-10-14",
-    3.6024
+    3.6026
    ],
    [
     "2022-10-17",
-    3.6997
+    3.6873
    ],
    [
     "2022-10-18",
-    3.6317
+    3.6291
    ],
    [
     "2022-10-19",
-    3.5234
+    3.5606
    ],
    [
     "2022-10-20",
-    3.5079
+    3.4838
    ],
    [
     "2022-10-21",
-    3.5502
+    3.5532
    ],
    [
     "2022-10-24",
-    3.5949
+    3.5672
    ],
    [
     "2022-10-25",
-    3.562
+    3.5823
    ],
    [
     "2022-10-26",
-    3.7084
+    3.6766
    ],
    [
     "2022-10-27",
-    3.7064
+    3.7067
    ],
    [
     "2022-10-28",
-    3.7553
+    3.7455
    ],
    [
     "2022-10-31",
-    3.6817
+    3.6741
    ],
    [
     "2022-11-01",
-    3.6326
+    3.6211
    ],
    [
     "2022-11-02",
-    3.685
+    3.6774
    ],
    [
     "2022-11-03",
-    3.862
+    3.8653
    ],
    [
     "2022-11-04",
-    3.8938
+    3.9148
    ],
    [
     "2022-11-07",
-    3.7769
-   ],
-   [
-    "2022-11-08",
     3.7811
    ],
    [
+    "2022-11-08",
+    3.7707
+   ],
+   [
     "2022-11-09",
-    3.6401
+    3.6563
    ],
    [
     "2022-11-10",
-    3.5697
+    3.5694
    ],
    [
     "2022-11-11",
-    3.5886
+    3.5553
    ],
    [
     "2022-11-14",
@@ -18912,87 +18912,87 @@
    ],
    [
     "2023-10-16",
-    3.0464
+    3.0421
    ],
    [
     "2023-10-17",
-    3.0541
+    3.0532
    ],
    [
     "2023-10-18",
-    3.038
+    3.0454
    ],
    [
     "2023-10-19",
-    3.0894
+    3.0774
    ],
    [
     "2023-10-20",
-    3.0788
+    3.0717
    ],
    [
     "2023-10-23",
-    3.0211
+    3.0156
    ],
    [
     "2023-10-24",
-    2.9612
+    2.9625
    ],
    [
     "2023-10-25",
-    2.9511
+    2.9591
    ],
    [
     "2023-10-26",
-    2.962
+    2.9656
    ],
    [
     "2023-10-27",
-    2.9485
+    2.9687
    ],
    [
     "2023-10-30",
-    2.9001
+    2.8841
    ],
    [
     "2023-10-31",
-    2.9278
+    2.91
    ],
    [
     "2023-11-01",
-    2.9713
+    2.9615
    ],
    [
     "2023-11-02",
-    3.0157
+    3.0255
    ],
    [
     "2023-11-03",
-    2.9179
+    2.9238
    ],
    [
     "2023-11-06",
-    2.9564
+    2.9524
    ],
    [
     "2023-11-07",
-    2.8195
+    2.8384
    ],
    [
     "2023-11-08",
-    2.7508
+    2.7492
    ],
    [
     "2023-11-09",
-    2.7151
+    2.7191
    ],
    [
     "2023-11-10",
-    2.748
+    2.7431
    ],
    [
     "2023-11-13",
-    2.8407
+    2.8393
    ],
    [
     "2023-11-14",
@@ -20864,51 +20864,51 @@
    ],
    [
     "2025-10-16",
-    2.1374
+    2.1361
    ],
    [
     "2025-10-17",
-    2.1585
+    2.1599
    ],
    [
     "2025-10-20",
-    2.1636
+    2.1721
    ],
    [
     "2025-10-21",
-    2.1872
+    2.1849
    ],
    [
     "2025-10-22",
-    2.2681
+    2.2275
    ],
    [
     "2025-10-23",
-    2.3572
+    2.374
    ],
    [
     "2025-10-24",
-    2.3719
+    2.3793
    ],
    [
     "2025-10-27",
-    2.4123
+    2.4099
    ],
    [
     "2025-10-28",
-    2.3617
+    2.3633
    ],
    [
     "2025-10-29",
-    2.3944
+    2.3971
    ],
    [
     "2025-10-30",
-    2.391
+    2.4092
    ],
    [
     "2025-10-31",
-    2.3995
+    2.3986
    ],
    [
     "2025-11-03",
@@ -20916,27 +20916,27 @@
    ],
    [
     "2025-11-04",
-    2.4473
+    2.4446
    ],
    [
     "2025-11-05",
-    2.4294
+    2.4325
    ],
    [
     "2025-11-06",
-    2.4964
+    2.4961
    ],
    [
     "2025-11-07",
-    2.4822
+    2.4821
    ],
    [
     "2025-11-10",
-    2.4951
+    2.5104
    ],
    [
     "2025-11-11",
-    2.5818
+    2.5757
    ],
    [
     "2025-11-12",
@@ -22027,8 +22027,8 @@
     3.2949
    ],
    [
-    "2026-12-24",
-    3.1781
+    "2026-12-28",
+    3.1695
    ]
   ],
   "d4": [
@@ -32849,7 +32849,7 @@
     1.7424
    ],
    [
-    "2026-12-24",
+    "2026-12-28",
     1.7424
    ]
   ],
@@ -39556,87 +39556,87 @@
    ],
    [
     "2022-10-14",
-    1.2951
+    1.2949
    ],
    [
     "2022-10-17",
-    1.3133
+    1.3257
    ],
    [
     "2022-10-18",
-    1.5238
+    1.5264
    ],
    [
     "2022-10-19",
-    1.7746
+    1.7374
    ],
    [
     "2022-10-20",
-    1.7736
+    1.7977
    ],
    [
     "2022-10-21",
-    1.8123
+    1.8093
    ],
    [
     "2022-10-24",
-    1.7954
+    1.823
    ],
    [
     "2022-10-25",
-    1.859
+    1.8387
    ],
    [
     "2022-10-26",
-    1.7981
+    1.8299
    ],
    [
     "2022-10-27",
-    1.7161
+    1.7158
    ],
    [
     "2022-10-28",
-    1.629
+    1.6388
    ],
    [
     "2022-10-31",
-    1.809
+    1.8166
    ],
    [
     "2022-11-01",
-    1.8701
+    1.8816
    ],
    [
     "2022-11-02",
-    1.9858
+    1.9934
    ],
    [
     "2022-11-03",
-    1.7848
+    1.7814
    ],
    [
     "2022-11-04",
-    1.8939
+    1.873
    ],
    [
     "2022-11-07",
-    1.9478
+    1.9436
    ],
    [
     "2022-11-08",
-    1.8462
+    1.8566
    ],
    [
     "2022-11-09",
-    2.0254
+    2.0092
    ],
    [
     "2022-11-10",
-    2.1371
+    2.1374
    ],
    [
     "2022-11-11",
-    2.1841
+    2.2174
    ],
    [
     "2022-11-14",
@@ -40556,87 +40556,87 @@
    ],
    [
     "2023-10-16",
-    1.1461
+    1.1504
    ],
    [
     "2023-10-17",
-    1.0972
+    1.0981
    ],
    [
     "2023-10-18",
-    1.0765
+    1.0691
    ],
    [
     "2023-10-19",
-    0.8938
+    0.9058
    ],
    [
     "2023-10-20",
-    0.9254
+    0.9326
    ],
    [
     "2023-10-23",
-    0.8744
+    0.8799
    ],
    [
     "2023-10-24",
-    0.8878
+    0.8865
    ],
    [
     "2023-10-25",
-    0.9939
+    0.9859
    ],
    [
     "2023-10-26",
-    0.9185
+    0.9149
    ],
    [
     "2023-10-27",
-    0.9718
+    0.9516
    ],
    [
     "2023-10-30",
-    1.0291
+    1.0451
    ],
    [
     "2023-10-31",
-    0.9287
+    0.9465
    ],
    [
     "2023-11-01",
-    0.7712
+    0.781
    ],
    [
     "2023-11-02",
-    0.7583
+    0.7485
    ],
    [
     "2023-11-03",
-    0.7841
+    0.7782
    ],
    [
     "2023-11-06",
-    0.8536
+    0.8576
    ],
    [
     "2023-11-07",
-    0.8922
+    0.8733
    ],
    [
     "2023-11-08",
-    0.9954
+    0.997
    ],
    [
     "2023-11-09",
-    1.0686
+    1.0646
    ],
    [
     "2023-11-10",
-    1.092
+    1.0969
    ],
    [
     "2023-11-13",
-    1.0248
+    1.0262
    ],
    [
     "2023-11-14",
@@ -42508,51 +42508,51 @@
    ],
    [
     "2025-10-16",
-    1.6778
+    1.6792
    ],
    [
     "2025-10-17",
-    1.6762
+    1.6748
    ],
    [
     "2025-10-20",
-    1.6846
+    1.6762
    ],
    [
     "2025-10-21",
-    1.6115
+    1.6138
    ],
    [
     "2025-10-22",
-    1.4871
+    1.5277
    ],
    [
     "2025-10-23",
-    1.458
+    1.4412
    ],
    [
     "2025-10-24",
-    1.3983
+    1.3909
    ],
    [
     "2025-10-27",
-    1.3954
+    1.3978
    ],
    [
     "2025-10-28",
-    1.4078
+    1.4062
    ],
    [
     "2025-10-29",
-    1.3676
+    1.3649
    ],
    [
     "2025-10-30",
-    1.3327
+    1.3146
    ],
    [
     "2025-10-31",
-    1.2515
+    1.2524
    ],
    [
     "2025-11-03",
@@ -42560,27 +42560,27 @@
    ],
    [
     "2025-11-04",
-    1.2675
+    1.2702
    ],
    [
     "2025-11-05",
-    1.2973
+    1.2942
    ],
    [
     "2025-11-06",
-    1.2048
+    1.2051
    ],
    [
     "2025-11-07",
-    1.2438
+    1.2439
    ],
    [
     "2025-11-10",
-    1.2984
+    1.2831
    ],
    [
     "2025-11-11",
-    1.2507
+    1.2568
    ],
    [
     "2025-11-12",
@@ -43671,8 +43671,8 @@
     1.0918
    ],
    [
-    "2026-12-24",
-    1.2184
+    "2026-12-28",
+    1.2315
    ]
   ],
   "rin_bd": [
@@ -54493,7 +54493,7 @@
     2.6136
    ],
    [
-    "2026-12-24",
+    "2026-12-28",
     2.6136
    ]
   ],
@@ -64152,51 +64152,51 @@
    ],
    [
     "2025-10-16",
-    -0.5578
+    -0.5591
    ],
    [
     "2025-10-17",
-    -0.4862
+    -0.4848
    ],
    [
     "2025-10-20",
-    -0.4946
+    -0.4861
    ],
    [
     "2025-10-21",
-    -0.4215
+    -0.4238
    ],
    [
     "2025-10-22",
-    -0.2971
+    -0.3377
    ],
    [
     "2025-10-23",
-    -0.268
+    -0.2512
    ],
    [
     "2025-10-24",
-    -0.3184
+    -0.311
    ],
    [
     "2025-10-27",
-    -0.3155
+    -0.3179
    ],
    [
     "2025-10-28",
-    -0.3278
+    -0.3262
    ],
    [
     "2025-10-29",
-    -0.2876
+    -0.2849
    ],
    [
     "2025-10-30",
-    -0.2528
+    -0.2346
    ],
    [
     "2025-10-31",
-    -0.1889
+    -0.1898
    ],
    [
     "2025-11-03",
@@ -64204,27 +64204,27 @@
    ],
    [
     "2025-11-04",
-    -0.2049
+    -0.2076
    ],
    [
     "2025-11-05",
-    -0.2348
+    -0.2317
    ],
    [
     "2025-11-06",
-    -0.1423
+    -0.1426
    ],
    [
     "2025-11-07",
-    -0.1601
+    -0.1602
    ],
    [
     "2025-11-10",
-    -0.2147
+    -0.1994
    ],
    [
     "2025-11-11",
-    -0.167
+    -0.1731
    ],
    [
     "2025-11-12",
@@ -65315,17 +65315,17 @@
     1.0968
    ],
    [
-    "2026-12-24",
-    0.9702
+    "2026-12-28",
+    0.9571
    ]
   ]
  },
  "read": [
-  "BOHO is +1.22 $/gal; D4 x 1.5 = 2.61, so RINs cover the soybean oil premium to heating oil by 1.40 $/gal before 45Z and LCFS.",
+  "BOHO is +1.23 $/gal; D4 x 1.5 = 2.61, so RINs cover the soybean oil premium to heating oil by 1.38 $/gal before 45Z and LCFS.",
   "D4 trades +0.329 over D6: a wide spread says biomass-based diesel, not ethanol, is the marginal RIN.",
-  "Best screen margin: Domestic UCO renewable diesel at +2.07 $/gal into California; weakest: Imported UCO renewable diesel at +0.51 $/gal outside it.",
-  "Highest breakeven D4 is Imported UCO renewable diesel at 1.44 vs D4 at 1.74: even the marginal pathway runs at screen prices.",
+  "Best screen margin: Domestic UCO renewable diesel at +2.05 $/gal into California; weakest: Imported UCO renewable diesel at +0.49 $/gal outside it.",
+  "Highest breakeven D4 is Imported UCO renewable diesel at 1.45 vs D4 at 1.74: even the marginal pathway runs at screen prices.",
   "Mandate: D4 generation through 2026-11 runs at 8.34 bn RINs a year vs a 9.07 bn biomass-based diesel obligation (-0.73 bn); the rest of the year needs 1.42 bn a month vs 0.69 so far, so the RIN has to keep paying for more gallons (or carryover RINs get drawn).",
-  "Soybean oil biodiesel: +1.46 $/gal with 45Z of 0.49; breakeven D4 0.77."
+  "Soybean oil biodiesel: +1.45 $/gal with 45Z of 0.49; breakeven D4 0.78."
  ]
 }
