@@ -3,6 +3,136 @@
  "scope": "main suppliers",
  "series": {
   "uco": {
+   "2024-01": {
+    "total": 221.79,
+    "by": {
+     "China": 129.77,
+     "Canada": 28.72,
+     "Germany": 11.7,
+     "Korea, South": 10.4,
+     "Colombia": 9.87,
+     "Netherlands": 8.17,
+     "Belgium": 6.03,
+     "Poland": 4.38
+    }
+   },
+   "2024-02": {
+    "total": 79.65,
+    "by": {
+     "China": 34.21,
+     "New Zealand": 16.37,
+     "Canada": 16.04,
+     "Colombia": 10.68,
+     "Australia": 2.18,
+     "India": 0.07,
+     "Brazil": 0.04,
+     "Mexico": 0.02
+    }
+   },
+   "2024-03": {
+    "total": 279.89,
+    "by": {
+     "China": 179.87,
+     "United Kingdom": 19.73,
+     "Canada": 18.5,
+     "Indonesia": 11.06,
+     "Australia": 9.83,
+     "New Zealand": 8.69,
+     "Ireland": 7.22,
+     "Germany": 7.06
+    }
+   },
+   "2024-04": {
+    "total": 118.56,
+    "by": {
+     "China": 46.61,
+     "Canada": 28.11,
+     "Colombia": 7.6,
+     "Germany": 6.49,
+     "Korea, South": 4.84,
+     "Indonesia": 4.74,
+     "Netherlands": 4.47,
+     "Belgium": 4.08
+    }
+   },
+   "2024-05": {
+    "total": 136.98,
+    "by": {
+     "China": 79.57,
+     "United Kingdom": 14.92,
+     "Canada": 14.62,
+     "Indonesia": 14.44,
+     "Ireland": 8.05,
+     "Vietnam": 4.72,
+     "India": 0.24,
+     "Colombia": 0.18
+    }
+   },
+   "2024-06": {
+    "total": 167.98,
+    "by": {
+     "China": 112.36,
+     "Canada": 29.23,
+     "Australia": 10.02,
+     "New Zealand": 5.86,
+     "Colombia": 4.3,
+     "Brazil": 3.86,
+     "Honduras": 1.4,
+     "Mexico": 0.81
+    }
+   },
+   "2024-07": {
+    "total": 195.88,
+    "by": {
+     "China": 100.49,
+     "Canada": 21.59,
+     "Malaysia": 15.03,
+     "Indonesia": 14.3,
+     "United Kingdom": 13.92,
+     "Ireland": 6.0,
+     "Korea, South": 5.99,
+     "Vietnam": 5.12
+    }
+   },
+   "2024-08": {
+    "total": 241.04,
+    "by": {
+     "China": 146.43,
+     "Malaysia": 40.96,
+     "Canada": 18.84,
+     "Korea, South": 10.41,
+     "Colombia": 6.37,
+     "Germany": 3.58,
+     "Mexico": 3.56,
+     "Poland": 3.13
+    }
+   },
+   "2024-09": {
+    "total": 312.08,
+    "by": {
+     "China": 149.2,
+     "Canada": 30.28,
+     "Korea, South": 22.09,
+     "Malaysia": 20.75,
+     "United Kingdom": 15.16,
+     "New Zealand": 12.0,
+     "Australia": 11.47,
+     "Ireland": 7.86
+    }
+   },
+   "2024-10": {
+    "total": 225.45,
+    "by": {
+     "China": 96.66,
+     "Malaysia": 51.73,
+     "Canada": 22.79,
+     "Indonesia": 19.59,
+     "Korea, South": 10.56,
+     "Germany": 6.54,
+     "Netherlands": 3.68,
+     "Belgium": 3.58
+    }
+   },
    "2024-11": {
     "total": 264.45,
     "by": {
@@ -317,6 +447,121 @@
    }
   },
   "tallow": {
+   "2024-01": {
+    "total": 98.08,
+    "by": {
+     "Brazil": 52.22,
+     "Canada": 12.95,
+     "Uruguay": 11.1,
+     "Australia": 10.14,
+     "Argentina": 5.68,
+     "New Zealand": 4.15,
+     "Mexico": 1.06,
+     "Colombia": 0.77
+    }
+   },
+   "2024-02": {
+    "total": 76.37,
+    "by": {
+     "Brazil": 33.65,
+     "Canada": 20.43,
+     "Australia": 9.05,
+     "New Zealand": 6.25,
+     "Argentina": 5.07,
+     "Mexico": 0.95,
+     "Turkey": 0.5,
+     "Colombia": 0.41
+    }
+   },
+   "2024-03": {
+    "total": 60.42,
+    "by": {
+     "Canada": 21.11,
+     "Argentina": 16.31,
+     "Uruguay": 13.56,
+     "Brazil": 9.36,
+     "Mexico": 0.08,
+     "Australia": 0.0
+    }
+   },
+   "2024-04": {
+    "total": 53.98,
+    "by": {
+     "Brazil": 21.89,
+     "Australia": 12.56,
+     "Canada": 8.04,
+     "New Zealand": 6.62,
+     "Uruguay": 4.54,
+     "Mexico": 0.33
+    }
+   },
+   "2024-05": {
+    "total": 87.01,
+    "by": {
+     "Australia": 33.05,
+     "Brazil": 23.39,
+     "Canada": 13.16,
+     "Uruguay": 11.84,
+     "New Zealand": 4.65,
+     "Mexico": 0.75,
+     "Colombia": 0.17
+    }
+   },
+   "2024-06": {
+    "total": 37.63,
+    "by": {
+     "Brazil": 18.26,
+     "Canada": 14.88,
+     "Mexico": 1.97,
+     "Australia": 1.58,
+     "New Zealand": 0.94
+    }
+   },
+   "2024-07": {
+    "total": 87.36,
+    "by": {
+     "Brazil": 32.46,
+     "Australia": 29.48,
+     "Canada": 18.78,
+     "New Zealand": 5.03,
+     "Mexico": 1.57,
+     "Argentina": 0.04
+    }
+   },
+   "2024-08": {
+    "total": 57.2,
+    "by": {
+     "Brazil": 32.81,
+     "Canada": 14.2,
+     "Uruguay": 7.13,
+     "Mexico": 3.06,
+     "United Kingdom": 0.0
+    }
+   },
+   "2024-09": {
+    "total": 92.28,
+    "by": {
+     "Australia": 30.86,
+     "Brazil": 16.66,
+     "Canada": 13.1,
+     "Argentina": 12.47,
+     "Uruguay": 10.84,
+     "New Zealand": 3.55,
+     "Mexico": 2.38,
+     "Colombia": 1.71
+    }
+   },
+   "2024-10": {
+    "total": 47.17,
+    "by": {
+     "Brazil": 20.75,
+     "Australia": 11.51,
+     "Canada": 11.41,
+     "New Zealand": 2.44,
+     "Mexico": 1.02,
+     "Costa Rica": 0.04
+    }
+   },
    "2024-11": {
     "total": 104.4,
     "by": {
@@ -625,6 +870,136 @@
    }
   },
   "canola": {
+   "2024-01": {
+    "total": 234.95,
+    "by": {
+     "Canada": 233.15,
+     "Australia": 1.22,
+     "Netherlands": 0.21,
+     "Mexico": 0.18,
+     "Italy": 0.11,
+     "Germany": 0.04,
+     "Spain": 0.02,
+     "India": 0.01
+    }
+   },
+   "2024-02": {
+    "total": 247.7,
+    "by": {
+     "Canada": 245.16,
+     "Australia": 1.39,
+     "Netherlands": 0.76,
+     "Mexico": 0.17,
+     "Spain": 0.15,
+     "Italy": 0.07,
+     "Japan": 0.0,
+     "Korea, South": 0.0
+    }
+   },
+   "2024-03": {
+    "total": 350.53,
+    "by": {
+     "Canada": 347.82,
+     "Australia": 1.33,
+     "Italy": 0.5,
+     "Turkey": 0.5,
+     "Mexico": 0.18,
+     "Netherlands": 0.11,
+     "Spain": 0.08,
+     "Japan": 0.01
+    }
+   },
+   "2024-04": {
+    "total": 288.15,
+    "by": {
+     "Canada": 286.19,
+     "Australia": 1.24,
+     "Italy": 0.22,
+     "Netherlands": 0.2,
+     "Spain": 0.15,
+     "Mexico": 0.14,
+     "Poland": 0.01,
+     "Japan": 0.0
+    }
+   },
+   "2024-05": {
+    "total": 299.24,
+    "by": {
+     "Canada": 296.98,
+     "Australia": 1.39,
+     "Italy": 0.34,
+     "Netherlands": 0.22,
+     "Mexico": 0.17,
+     "Spain": 0.12,
+     "Poland": 0.02,
+     "China": 0.0
+    }
+   },
+   "2024-06": {
+    "total": 219.92,
+    "by": {
+     "Canada": 216.89,
+     "Turkey": 1.21,
+     "Australia": 0.98,
+     "Netherlands": 0.34,
+     "Italy": 0.24,
+     "Spain": 0.13,
+     "Mexico": 0.11,
+     "Japan": 0.01
+    }
+   },
+   "2024-07": {
+    "total": 311.89,
+    "by": {
+     "Canada": 309.33,
+     "Australia": 1.27,
+     "Turkey": 0.49,
+     "Netherlands": 0.2,
+     "Argentina": 0.17,
+     "Spain": 0.14,
+     "Mexico": 0.14,
+     "Uruguay": 0.09
+    }
+   },
+   "2024-08": {
+    "total": 256.88,
+    "by": {
+     "Canada": 254.87,
+     "Australia": 0.94,
+     "Turkey": 0.55,
+     "Italy": 0.19,
+     "Mexico": 0.15,
+     "Netherlands": 0.13,
+     "Spain": 0.02,
+     "France": 0.02
+    }
+   },
+   "2024-09": {
+    "total": 234.33,
+    "by": {
+     "Canada": 232.32,
+     "Australia": 1.48,
+     "Netherlands": 0.17,
+     "Mexico": 0.15,
+     "Spain": 0.12,
+     "Italy": 0.06,
+     "Germany": 0.02,
+     "France": 0.02
+    }
+   },
+   "2024-10": {
+    "total": 308.57,
+    "by": {
+     "Canada": 305.84,
+     "Australia": 1.09,
+     "Turkey": 0.69,
+     "Netherlands": 0.41,
+     "Spain": 0.25,
+     "Mexico": 0.17,
+     "Italy": 0.1,
+     "France": 0.02
+    }
+   },
    "2024-11": {
     "total": 294.7,
     "by": {
@@ -929,6 +1304,89 @@
    }
   },
   "soyoil": {
+   "2024-01": {
+    "total": 12.14,
+    "by": {
+     "Mexico": 9.92,
+     "Canada": 2.22
+    }
+   },
+   "2024-02": {
+    "total": 5.81,
+    "by": {
+     "Mexico": 4.23,
+     "Canada": 1.58,
+     "Korea, South": 0.0
+    }
+   },
+   "2024-03": {
+    "total": 8.27,
+    "by": {
+     "Mexico": 4.08,
+     "Canada": 2.2,
+     "Argentina": 1.99
+    }
+   },
+   "2024-04": {
+    "total": 13.38,
+    "by": {
+     "Argentina": 8.01,
+     "Mexico": 3.6,
+     "Canada": 1.64,
+     "France": 0.12,
+     "India": 0.01
+    }
+   },
+   "2024-05": {
+    "total": 29.5,
+    "by": {
+     "Argentina": 24.99,
+     "Mexico": 2.85,
+     "Canada": 1.59,
+     "China": 0.07
+    }
+   },
+   "2024-06": {
+    "total": 40.71,
+    "by": {
+     "Argentina": 37.0,
+     "Canada": 1.89,
+     "Mexico": 1.81,
+     "Korea, South": 0.0
+    }
+   },
+   "2024-07": {
+    "total": 26.2,
+    "by": {
+     "Argentina": 22.74,
+     "Canada": 2.0,
+     "Mexico": 1.46
+    }
+   },
+   "2024-08": {
+    "total": 5.26,
+    "by": {
+     "Mexico": 3.51,
+     "Canada": 1.69,
+     "India": 0.05,
+     "Korea, South": 0.0
+    }
+   },
+   "2024-09": {
+    "total": 7.34,
+    "by": {
+     "Mexico": 5.25,
+     "Canada": 1.99,
+     "India": 0.1
+    }
+   },
+   "2024-10": {
+    "total": 4.75,
+    "by": {
+     "Mexico": 3.04,
+     "Canada": 1.71
+    }
+   },
    "2024-11": {
     "total": 21.59,
     "by": {
@@ -1110,6 +1568,136 @@
    }
   },
   "palm": {
+   "2024-01": {
+    "total": 171.06,
+    "by": {
+     "Indonesia": 153.46,
+     "Malaysia": 15.62,
+     "Mexico": 1.15,
+     "Colombia": 0.38,
+     "Ecuador": 0.32,
+     "Brazil": 0.05,
+     "Spain": 0.04,
+     "Netherlands": 0.02
+    }
+   },
+   "2024-02": {
+    "total": 209.3,
+    "by": {
+     "Indonesia": 198.49,
+     "Malaysia": 8.54,
+     "Mexico": 1.52,
+     "Colombia": 0.5,
+     "Ecuador": 0.16,
+     "Singapore": 0.04,
+     "Netherlands": 0.04,
+     "Taiwan": 0.0
+    }
+   },
+   "2024-03": {
+    "total": 138.29,
+    "by": {
+     "Indonesia": 132.16,
+     "Malaysia": 4.47,
+     "Mexico": 0.76,
+     "Ecuador": 0.43,
+     "Colombia": 0.43,
+     "Netherlands": 0.03,
+     "Costa Rica": 0.02,
+     "Brazil": 0.0
+    }
+   },
+   "2024-04": {
+    "total": 149.46,
+    "by": {
+     "Indonesia": 132.86,
+     "Malaysia": 13.25,
+     "Mexico": 1.84,
+     "Colombia": 0.8,
+     "Ecuador": 0.34,
+     "Brazil": 0.13,
+     "India": 0.12,
+     "Netherlands": 0.04
+    }
+   },
+   "2024-05": {
+    "total": 125.33,
+    "by": {
+     "Indonesia": 110.26,
+     "Malaysia": 10.74,
+     "Singapore": 1.99,
+     "Mexico": 1.04,
+     "Colombia": 0.63,
+     "Ecuador": 0.53,
+     "Netherlands": 0.04,
+     "Japan": 0.04
+    }
+   },
+   "2024-06": {
+    "total": 150.16,
+    "by": {
+     "Indonesia": 134.02,
+     "Malaysia": 13.96,
+     "Mexico": 0.99,
+     "Colombia": 0.66,
+     "Ecuador": 0.46,
+     "Netherlands": 0.03,
+     "Singapore": 0.02,
+     "India": 0.01
+    }
+   },
+   "2024-07": {
+    "total": 138.22,
+    "by": {
+     "Indonesia": 118.99,
+     "Malaysia": 16.12,
+     "Singapore": 1.03,
+     "Mexico": 0.89,
+     "Colombia": 0.71,
+     "Ecuador": 0.4,
+     "Netherlands": 0.08,
+     "Canada": 0.0
+    }
+   },
+   "2024-08": {
+    "total": 112.12,
+    "by": {
+     "Indonesia": 94.25,
+     "Malaysia": 14.27,
+     "Mexico": 1.24,
+     "Singapore": 1.0,
+     "Colombia": 0.93,
+     "Ecuador": 0.38,
+     "Netherlands": 0.05,
+     "Taiwan": 0.0
+    }
+   },
+   "2024-09": {
+    "total": 138.16,
+    "by": {
+     "Indonesia": 120.56,
+     "Malaysia": 14.95,
+     "Mexico": 1.29,
+     "Colombia": 0.93,
+     "Ecuador": 0.34,
+     "Netherlands": 0.04,
+     "Turkey": 0.02,
+     "Canada": 0.01
+    }
+   },
+   "2024-10": {
+    "total": 117.01,
+    "by": {
+     "Indonesia": 100.49,
+     "Malaysia": 14.17,
+     "Mexico": 1.01,
+     "Colombia": 0.69,
+     "Ecuador": 0.51,
+     "India": 0.09,
+     "Netherlands": 0.04,
+     "Canada": 0.01
+    }
+   },
    "2024-11": {
     "total": 175.68,
     "by": {
@@ -1445,7 +2033,17 @@
   "2025-02": 1,
   "2025-01": 1,
   "2024-12": 1,
-  "2024-11": 1
+  "2024-11": 1,
+  "2024-10": 1,
+  "2024-09": 1,
+  "2024-08": 1,
+  "2024-07": 1,
+  "2024-06": 1,
+  "2024-05": 1,
+  "2024-04": 1,
+  "2024-03": 1,
+  "2024-02": 1,
+  "2024-01": 1
  },
  "asof": "2026-10"
 }
