@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "view": "Mixed",
  "n_up": 4,
  "n_dn": 3,
- "lead": "Soybean oil is at 59.0\u00a2, up 1% in a month and 35% of the way up its one-year range. A biodiesel plant could pay about 77\u00a2 at today's diesel and credit prices, so plant economics are not what is holding the price back. Policy is the open question: the 2026 mandate is running 0.7 billion credits short, though up to 1.4 billion left over from 2025 could help fill the hole, and EPA has not said whether waived volumes will be added back.",
+ "lead": "Soybean oil is at 58.1\u00a2, down 1% in a month and 32% of the way up its one-year range. A biodiesel plant could pay about 76\u00a2 at today's diesel and credit prices, so plant economics are not what is holding the price back. Policy is the open question: the 2026 mandate is running 0.7 billion credits short, though up to 1.4 billion left over from 2025 could help fill the hole, and EPA has not said whether waived volumes will be added back.",
  "points": [
   {
    "k": "Plant margins",
    "s": 1,
-   "t": "A plant can pay 77\u00a2 for oil that costs 59\u00a2",
-   "x": "Diesel is worth 41\u00a2 a pound of oil and credits another 35\u00a2. The 18\u00a2 cushion says plants want more oil, not less."
+   "t": "A plant can pay 76\u00a2 for oil that costs 58\u00a2",
+   "x": "Diesel is worth 40\u00a2 a pound of oil and credits another 35\u00a2. The 18\u00a2 cushion says plants want more oil, not less."
   },
   {
    "k": "Mandate",
@@ -26,7 +26,7 @@
   {
    "k": "Credit price",
    "s": -1,
-   "t": "D4 credits at $1.74, down 24\u00a2 in a month",
+   "t": "D4 credits at $1.74, down 14\u00a2 in a month",
    "x": "Settled 23 Dec. Each 10\u00a2 on the credit moves what a plant can pay by 2\u00a2 a pound."
   },
   {
@@ -44,7 +44,7 @@
   {
    "k": "Palm oil price",
    "s": 1,
-   "t": "Soybean oil costs $145 a tonne more than palm",
+   "t": "Soybean oil costs $155 a tonne more than palm",
    "x": "The five-year middle is $246. A narrow gap gives buyers such as India less reason to switch to palm."
   },
   {
@@ -62,15 +62,15 @@
   {
    "k": "Funds",
    "s": 0,
-   "t": "Funds are short 3,503 soybean oil contracts",
-   "x": "As of 21 Dec. That is higher than 38% of the past three years, so positioning is not stretched."
+   "t": "Funds are long 682 soybean oil contracts",
+   "x": "As of 28 Dec. That is higher than 40% of the past three years, so positioning is not stretched."
   }
  ],
  "parity": {
   "parts": [
    [
     "Diesel value",
-    41.3
+    40.1
    ],
    [
     "D4 credits",
@@ -89,10 +89,10 @@
     -6.7
    ]
   ],
-  "can_pay": 77.0,
-  "price": 59.01,
-  "gap": 18.0,
-  "no_tax": 70.5,
+  "can_pay": 75.8,
+  "price": 58.08,
+  "gap": 17.7,
+  "no_tax": 69.2,
   "hist": [
    [
     "2024-06-28",
@@ -761,10 +761,10 @@
     42.3
    ],
    [
-    "2026-12-29",
-    70.5,
-    59.0,
-    41.3
+    "2026-12-30",
+    69.2,
+    58.1,
+    40.1
    ]
   ],
   "d4_date": "2026-12-23",
@@ -834,10 +834,10 @@
   "next_month_need": 0.77,
   "asof": "2026-11"
  },
- "month_chg": 1.1,
+ "month_chg": -1.2,
  "range": [
   48.11,
   79.09
  ],
- "d4_chg": -0.244
+ "d4_chg": -0.138
 }

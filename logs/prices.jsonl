@@ -12,3 +12,4 @@
 {"t": "2026-12-28 01:27 UTC", "source": "prices", "ok": true, "asof": "2026-12-24", "detail": ""}
 {"t": "2026-12-29 04:28 UTC", "source": "prices", "ok": true, "asof": "2026-12-28", "detail": ""}
 {"t": "2026-12-30 03:03 UTC", "source": "prices", "ok": true, "asof": "2026-12-29", "detail": ""}
+{"t": "2026-12-31 03:05 UTC", "source": "prices", "ok": true, "asof": "2026-12-30", "detail": ""}
