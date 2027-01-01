@@ -1,85 +1,85 @@
 {
- "updated": "2026-12-31 03:05",
+ "updated": "2027-01-01 03:16",
  "prices": {
   "ZL": {
-   "close": 58.08,
-   "date": "2026-12-30",
+   "close": 59.54,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "c/lb",
    "desc": "CBOT soybean oil",
-   "prev": 59.01,
+   "prev": 58.08,
    "stale": false
   },
   "ZS": {
-   "close": 1260.25,
-   "date": "2026-12-30",
+   "close": 1269.5,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "c/bu",
    "desc": "CBOT soybeans",
-   "prev": 1261.25,
+   "prev": 1260.25,
    "stale": false
   },
   "ZM": {
-   "close": 342.7,
-   "date": "2026-12-30",
+   "close": 342.8,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "$/st",
    "desc": "CBOT soybean meal",
-   "prev": 340.7,
+   "prev": 342.7,
    "stale": false
   },
   "ZC": {
-   "close": 444.0,
-   "date": "2026-12-30",
+   "close": 442.0,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "c/bu",
    "desc": "CBOT corn",
-   "prev": 445.75,
+   "prev": 444.0,
    "stale": false
   },
   "OSF": {
-   "close": 46.4,
-   "date": "2026-12-29",
+   "close": 45.875,
+   "date": "2026-12-30",
    "contract": "c1",
    "unit": "%",
    "desc": "CBOT soybean oilshare",
-   "prev": 46.5,
+   "prev": 46.4,
    "stale": false
   },
   "HO": {
-   "close": 3.0046,
-   "date": "2026-12-30",
+   "close": 3.1484,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "$/gal",
    "desc": "NYMEX NY Harbor ULSD",
-   "prev": 3.096,
+   "prev": 3.0046,
    "stale": false
   },
   "RB": {
-   "close": 2.4102,
-   "date": "2026-12-30",
+   "close": 2.5108,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "$/gal",
    "desc": "NYMEX RBOB gasoline",
-   "prev": 2.4268,
+   "prev": 2.4102,
    "stale": false
   },
   "CL": {
-   "close": 76.36,
-   "date": "2026-12-30",
+   "close": 80.87,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "$/bbl",
    "desc": "NYMEX WTI crude",
-   "prev": 78.93,
+   "prev": 76.36,
    "stale": false
   },
   "CU": {
-   "close": 1.55,
+   "close": 1.59,
    "date": "2026-12-30",
-   "contract": "c2",
+   "contract": "c1",
    "unit": "$/gal",
    "desc": "Chicago ethanol (Platts) swap",
-   "prev": 1.5425,
+   "prev": 1.59,
    "stale": false
   },
   "RN4": {
@@ -128,7 +128,7 @@
    "stale": true
   },
   "FCPO": {
-   "close": 4799.0,
+   "close": 4834.0,
    "date": "2026-12-30",
    "contract": "c1",
    "unit": "MYR/t",
@@ -138,7 +138,7 @@
   },
   "FUCO": {
    "close": 903.5,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "contract": "c1",
    "unit": "$/t",
    "desc": "Bursa used cooking oil",
@@ -146,30 +146,30 @@
    "stale": false
   },
   "RS": {
-   "close": 782.0,
-   "date": "2026-12-30",
+   "close": 787.5,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "CAD/t",
    "desc": "ICE canola",
-   "prev": 791.3,
+   "prev": 782.0,
    "stale": false
   },
   "ECO": {
-   "close": 525.5,
-   "date": "2026-12-30",
+   "close": 532.25,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "EUR/t",
    "desc": "Euronext rapeseed",
-   "prev": 530.0,
+   "prev": 525.5,
    "stale": false
   },
   "ULS": {
-   "close": 928.25,
-   "date": "2026-12-30",
+   "close": 961.25,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "$/t",
    "desc": "ICE low sulphur gasoil",
-   "prev": 961.25,
+   "prev": 928.25,
    "stale": false
   },
   "FBD": {
@@ -200,22 +200,22 @@
    "stale": true
   },
   "USDMYR": {
-   "close": 4.174,
-   "date": "2026-12-31",
+   "close": 4.177,
+   "date": "2027-01-01",
    "unit": "fx",
    "desc": "USDMYR",
    "stale": false
   },
   "USDCAD": {
-   "close": 1.44196,
-   "date": "2026-12-31",
+   "close": 1.44663,
+   "date": "2027-01-01",
    "unit": "fx",
    "desc": "USDCAD",
    "stale": false
   },
   "EURUSD": {
-   "close": 1.05976,
-   "date": "2026-12-31",
+   "close": 1.05396,
+   "date": "2027-01-01",
    "unit": "fx",
    "desc": "EURUSD",
    "stale": false

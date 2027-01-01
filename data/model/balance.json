@@ -1205,21 +1205,25 @@
   [
    "2026-09",
    0.3808
+  ],
+  [
+   "2026-10",
+   0.3635
   ]
  ],
  "feed_mix_last12_mlb": {
-  "Soybean oil": 14828.0,
-  "Corn oil (DCO)": 4860.0,
-  "Canola oil": 3598.0,
-  "Tallow": 8094.0,
-  "Yellow grease (incl. UCO)": 5803.0,
-  "White grease": 507.0,
-  "Poultry fat": 299.0,
-  "Other vegetable oils": 816.0,
-  "Other waste oils/fats": 167.0
+  "Soybean oil": 15109.0,
+  "Corn oil (DCO)": 4814.0,
+  "Canola oil": 3768.0,
+  "Tallow": 7838.0,
+  "Yellow grease (incl. UCO)": 6066.0,
+  "White grease": 510.0,
+  "Poultry fat": 300.0,
+  "Other vegetable oils": 864.0,
+  "Other waste oils/fats": 173.0
  },
- "eia_soy_12m_bn_lb": 14.83,
- "eia_soy_last": "2026-09",
+ "eia_soy_12m_bn_lb": 15.11,
+ "eia_soy_last": "2026-10",
  "wasde": {
   "report": "2026-12",
   "columns": [],

@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "view": "Mixed",
- "n_up": 4,
+ "n_up": 3,
  "n_dn": 3,
- "lead": "Soybean oil is at 58.1\u00a2, down 1% in a month and 32% of the way up its one-year range. A biodiesel plant could pay about 76\u00a2 at today's diesel and credit prices, so plant economics are not what is holding the price back. Policy is the open question: the 2026 mandate is running 0.7 billion credits short, though up to 1.4 billion left over from 2025 could help fill the hole, and EPA has not said whether waived volumes will be added back.",
+ "lead": "Soybean oil is at 59.5\u00a2, down 0% in a month and 36% of the way up its one-year range. A biodiesel plant could pay about 78\u00a2 at today's diesel and credit prices, so plant economics are not what is holding the price back. Policy is the open question: the 2026 mandate is running 0.7 billion credits short, though up to 1.4 billion left over from 2025 could help fill the hole, and EPA has not said whether waived volumes will be added back.",
  "points": [
   {
    "k": "Plant margins",
    "s": 1,
-   "t": "A plant can pay 76\u00a2 for oil that costs 58\u00a2",
-   "x": "Diesel is worth 40\u00a2 a pound of oil and credits another 35\u00a2. The 18\u00a2 cushion says plants want more oil, not less."
+   "t": "A plant can pay 78\u00a2 for oil that costs 60\u00a2",
+   "x": "Diesel is worth 42\u00a2 a pound of oil and credits another 35\u00a2. The 18\u00a2 cushion says plants want more oil, not less."
   },
   {
    "k": "Mandate",
@@ -26,14 +26,14 @@
   {
    "k": "Credit price",
    "s": -1,
-   "t": "D4 credits at $1.74, down 14\u00a2 in a month",
+   "t": "D4 credits at $1.74, down 25\u00a2 in a month",
    "x": "Settled 23 Dec. Each 10\u00a2 on the credit moves what a plant can pay by 2\u00a2 a pound."
   },
   {
    "k": "Biofuel use of soybean oil",
-   "s": 1,
-   "t": "USDA needs 17.8 billion pounds in 2026/27; the last 12 months used 14.8",
-   "x": "That is a 20% jump, or 1.48 billion a month. Sep 2026 used 1.41 billion, so the forecast still has to be earned."
+   "s": 0,
+   "t": "USDA needs 17.8 billion pounds in 2026/27; the last 12 months used 15.1",
+   "x": "That is a 18% jump, or 1.48 billion a month. Oct 2026 used 1.29 billion, so the forecast still has to be earned."
   },
   {
    "k": "US stocks",
@@ -44,7 +44,7 @@
   {
    "k": "Palm oil price",
    "s": 1,
-   "t": "Soybean oil costs $155 a tonne more than palm",
+   "t": "Soybean oil costs $123 a tonne more than palm",
    "x": "The five-year middle is $246. A narrow gap gives buyers such as India less reason to switch to palm."
   },
   {
@@ -70,7 +70,7 @@
   "parts": [
    [
     "Diesel value",
-    40.1
+    42.0
    ],
    [
     "D4 credits",
@@ -89,10 +89,10 @@
     -6.7
    ]
   ],
-  "can_pay": 75.8,
-  "price": 58.08,
-  "gap": 17.7,
-  "no_tax": 69.2,
+  "can_pay": 77.7,
+  "price": 59.54,
+  "gap": 18.2,
+  "no_tax": 71.2,
   "hist": [
    [
     "2024-06-28",
@@ -761,10 +761,10 @@
     42.3
    ],
    [
-    "2026-12-30",
-    69.2,
-    58.1,
-    40.1
+    "2026-12-31",
+    71.2,
+    59.5,
+    42.0
    ]
   ],
   "d4_date": "2026-12-23",
@@ -834,10 +834,10 @@
   "next_month_need": 0.77,
   "asof": "2026-11"
  },
- "month_chg": -1.2,
+ "month_chg": -0.2,
  "range": [
-  48.11,
+  48.44,
   79.09
  ],
- "d4_chg": -0.138
+ "d4_chg": -0.249
 }

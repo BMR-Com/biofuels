@@ -8,8 +8,8 @@
  },
  "data/prices/FBD.csv": {
   "good": 58247,
-  "last": "2026-12-31",
-  "received": 490,
+  "last": "2027-01-01",
+  "received": 1226,
   "since": "2026-12-28",
   "why": "empty"
  }
