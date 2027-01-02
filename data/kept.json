@@ -1,7 +1,7 @@
 {
  "data/catchup.json": {
   "good": 885,
-  "last": "2027-01-01",
+  "last": "2027-01-02",
   "received": 53,
   "since": "2026-12-28",
   "why": "empty"
