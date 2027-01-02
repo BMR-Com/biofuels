@@ -44,7 +44,7 @@
   {
    "k": "Palm oil price",
    "s": 1,
-   "t": "Soybean oil costs $123 a tonne more than palm",
+   "t": "Soybean oil costs $155 a tonne more than palm",
    "x": "The five-year middle is $246. A narrow gap gives buyers such as India less reason to switch to palm."
   },
   {
@@ -390,19 +390,19 @@
    ],
    [
     "2025-10-17",
-    44.7,
+    44.6,
     51.1,
     28.8
    ],
    [
     "2025-10-24",
-    46.1,
+    46.0,
     50.3,
-    31.7
+    31.6
    ],
    [
     "2025-10-31",
-    46.1,
+    46.2,
     48.7,
     32.0
    ],

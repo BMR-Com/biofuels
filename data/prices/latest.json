@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 03:16",
+ "updated": "2027-01-02 02:59",
  "prices": {
   "ZL": {
    "close": 59.54,
@@ -38,12 +38,12 @@
    "stale": false
   },
   "OSF": {
-   "close": 45.875,
-   "date": "2026-12-30",
+   "close": 46.475,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "%",
    "desc": "CBOT soybean oilshare",
-   "prev": 46.4,
+   "prev": 45.875,
    "stale": false
   },
   "HO": {
@@ -74,8 +74,8 @@
    "stale": false
   },
   "CU": {
-   "close": 1.59,
-   "date": "2026-12-30",
+   "close": 1.56,
+   "date": "2026-12-31",
    "contract": "c1",
    "unit": "$/gal",
    "desc": "Chicago ethanol (Platts) swap",
@@ -207,7 +207,7 @@
    "stale": false
   },
   "USDCAD": {
-   "close": 1.44663,
+   "close": 1.4464,
    "date": "2027-01-01",
    "unit": "fx",
    "desc": "USDCAD",
