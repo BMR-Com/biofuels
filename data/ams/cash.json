@@ -74,6 +74,30 @@
   },
   {
    "date": "2026-12-18",
+   "item": "tallow_edible",
+   "value": 64.0,
+   "raw": "64.0",
+   "line": "Chicago 64.00 63.50- 65.50 55.00 Tallows, Proteins and Hides",
+   "report": "roundup"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "cwg_rt",
+   "value": 44.5,
+   "raw": "44.5",
+   "line": "Minneapolis 43.00- 46.00 43.00- 46.00 38.00- 47.50 Minneapolis Weekly Feedstuffs J F M A M J J A S O N D",
+   "report": "roundup"
+  },
+  {
+   "date": "2026-12-18",
+   "item": "yg_rt",
+   "value": 40.0,
+   "raw": "40.0",
+   "line": "Minneapolis 36.00- 44.00 38.00- 47.00 32.00- 41.00 Minneapolis Weekly Feedstuffs",
+   "report": "roundup"
+  },
+  {
+   "date": "2026-12-18",
    "item": "sbo_crude_il",
    "value": 59.92,
    "raw": "55.92-63.92",
@@ -119,31 +143,7 @@
    "raw": "43.0-46.0",
    "line": "Minnesota Ask 43.00-46.00 UNCH 44.67 44.13 FOB-T",
    "report": "byproduct"
-  },
-  {
-   "date": "2026-12-18",
-   "item": "tallow_edible",
-   "value": 64.0,
-   "raw": "64.0",
-   "line": "Chicago 64.00 63.50- 65.50 55.00 Tallows, Proteins and Hides",
-   "report": "roundup"
-  },
-  {
-   "date": "2026-12-18",
-   "item": "cwg_rt",
-   "value": 44.5,
-   "raw": "44.5",
-   "line": "Minneapolis 43.00- 46.00 43.00- 46.00 38.00- 47.50 Minneapolis Weekly Feedstuffs J F M A M J J A S O N D",
-   "report": "roundup"
-  },
-  {
-   "date": "2026-12-18",
-   "item": "yg_rt",
-   "value": 40.0,
-   "raw": "40.0",
-   "line": "Minneapolis 36.00- 44.00 38.00- 47.00 32.00- 41.00 Minneapolis Weekly Feedstuffs",
-   "report": "roundup"
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2027-01-02"
 }
